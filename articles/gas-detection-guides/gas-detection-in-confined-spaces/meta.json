@@ -1,0 +1,38 @@
+{
+  "title": "Gas Detection in Confined Spaces: Testing Order, Limits and Sampling",
+  "keyword": "confined space gas detection",
+  "subtitle": "What counts as a confined space, the atmosphere limits in OSHA 1910.146, why oxygen is tested first, alarm set points, remote sampling times and continuous monitoring",
+  "meta_title": "Confined Space Gas Detection: Testing and Limits",
+  "meta_description": "Confined space gas detection: OSHA 1910.146 limits, testing order, 4 gas alarm set points, remote sampling times, tubing choice and bump testing.",
+  "summary": "How to test and monitor the air in tanks, vessels, pits and sewers before and during entry, with the limits, test order and sampling rules.",
+  "card_title": "Gas Detection in Confined Spaces",
+  "author": "SWME Technical Staff",
+  "published": "2026-11-30",
+  "status": "published",
+  "sort_order": 10,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "Confined Space Atmospheric Testing Order",
+    "alt": "Infographic of the OSHA testing order for confined spaces: oxygen first, then flammable gases, then toxic gases, then continuous monitoring during entry",
+    "steps": [
+      [
+        "Oxygen",
+        "Test first. Below 19.5% or above 23.5% is hazardous."
+      ],
+      [
+        "Flammables",
+        "Then combustible gases. Over 10% LFL is hazardous."
+      ],
+      [
+        "Toxics",
+        "Then toxic gases against their exposure limits."
+      ],
+      [
+        "Monitor",
+        "Keep monitoring where entrants work, for the whole entry."
+      ]
+    ]
+  },
+  "slug": "gas-detection-in-confined-spaces"
+}

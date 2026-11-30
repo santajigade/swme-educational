@@ -1,0 +1,38 @@
+{
+  "title": "Surface Temperature Measurement on Pipes and Vessels",
+  "keyword": "surface temperature measurement",
+  "subtitle": "When a clamp on sensor can replace a thermowell, the sensor types, what causes the errors, how to install and insulate it, and why infrared struggles on bare metal",
+  "meta_title": "Surface Temperature Measurement on Pipes and Vessels",
+  "meta_description": "Surface temperature measurement on pipes: clamp on vs thermowell, sensor types, error sources, insulation and mounting rules, and infrared on bare metal.",
+  "summary": "How to measure pipe and vessel temperature from the outside with clamp on, weld pad and magnetic sensors, and how to keep the error small.",
+  "card_title": "Surface Temperature Measurement on Pipes",
+  "author": "SWME Technical Staff",
+  "published": "2026-11-30",
+  "status": "published",
+  "sort_order": 10,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "Installing a Pipe Clamp Temperature Sensor",
+    "alt": "Infographic of the steps to install a pipe clamp temperature sensor: clean the pipe, mount on the upper half, ensure direct contact, insulate around the sensor",
+    "steps": [
+      [
+        "Clean the pipe",
+        "Remove debris, grease and moisture from a contact area a little larger than the sensor."
+      ],
+      [
+        "Upper half",
+        "Mount on the upper half of the pipe; use the bottom only if the pipe runs partly full."
+      ],
+      [
+        "Direct contact",
+        "Tip touching the metal, no air gap. Thermal compound helps where the sensor needs it."
+      ],
+      [
+        "Insulate",
+        "For Rosemount Xwell: at least 1/2 in thick and 6 in each side of the clamp."
+      ]
+    ]
+  },
+  "slug": "surface-temperature-measurement-on-pipes"
+}

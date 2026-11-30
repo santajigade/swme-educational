@@ -7,12 +7,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Protecting Instruments from Overpressure and Water Hammer
 - [ ] Pressure Gauge Accuracy Classes Explained (EN 837 and ASME B40.100)
 - [ ] Liquid Filled vs Dry Pressure Gauges
 
 ## Flow (flow-measurement-guides)
-- [ ] Clamp On Ultrasonic Flow Meter Basics (check overlap with /blog/xft-clamp-on-ultrasonic-flow-meter-uae; keep it generic)
 - [ ] How Positive Displacement Flow Meters Work
 - [ ] Flow Meter Accuracy: Percent of Reading vs Percent of Full Scale
 
@@ -21,12 +19,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Reflex vs Transparent Level Gauges
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Surface Temperature Measurement on Pipes and Vessels
 - [ ] Thermocouple Extension Wire vs Compensating Cable
 - [ ] How to Calibrate a Temperature Sensor with a Dry Block Calibrator
 
 ## Gas detection (gas-detection-guides)
-- [ ] Gas Detection in Confined Spaces
 - [ ] Hazardous Area Zones 0, 1 and 2 and Gas Detector Selection
 - [ ] Ammonia Gas Detection in Refrigeration Plants
 
@@ -61,3 +57,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   temperature-sensor-response-time, catalytic-bead-sensor-poisoning
 - 2026-11-26: how-to-calibrate-a-pressure-gauge, straight-pipe-run-requirements-for-flow-meters,
   tank-strapping-tables-explained, y-strainer-vs-basket-strainer
+- 2026-11-30: instrument-overpressure-and-water-hammer-protection, clamp-on-ultrasonic-flow-meter-basics,
+  surface-temperature-measurement-on-pipes, gas-detection-in-confined-spaces

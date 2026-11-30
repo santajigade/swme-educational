@@ -1,0 +1,40 @@
+{
+  "title": "Clamp On Ultrasonic Flow Meter Basics",
+  "keyword": "clamp on ultrasonic flow meter",
+  "subtitle": "How transit time and Doppler meters measure flow through the pipe wall, V, W and Z mounting, the pipe data they need, installation rules and how to fix a weak signal",
+  "meta_title": "Clamp On Ultrasonic Flow Meter Basics",
+  "meta_description": "Clamp on ultrasonic flow meter basics: transit time vs Doppler, V, W and Z mounting, straight runs, pipe data, accuracy and signal troubleshooting.",
+  "summary": "How clamp on ultrasonic flow meters measure through the pipe wall, how to mount them and what limits their accuracy.",
+  "card_title": "Clamp On Ultrasonic Flow Meter Basics",
+  "author": "SWME Technical Staff",
+  "published": "2026-11-30",
+  "status": "published",
+  "sort_order": 10,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Transit Time vs Doppler",
+    "alt": "Infographic comparing transit time and Doppler clamp on ultrasonic flow meters on how they measure, the liquids they suit and typical accuracy",
+    "columns": [
+      [
+        "Transit time",
+        [
+          "Times pulses sent with and against the flow",
+          "Suits clean liquids such as water and oil",
+          "Typically about 1 to 2% of reading",
+          "Too much gas or solids weakens the signal"
+        ]
+      ],
+      [
+        "Doppler",
+        [
+          "Measures the frequency shift from particles or bubbles",
+          "Needs at least 100 ppm of particles of 100 micron or larger",
+          "About 1% when properly calibrated",
+          "Generally will not work on drinking water"
+        ]
+      ]
+    ]
+  },
+  "slug": "clamp-on-ultrasonic-flow-meter-basics"
+}

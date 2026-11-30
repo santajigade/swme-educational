@@ -1,0 +1,38 @@
+{
+  "title": "Protecting Instruments from Overpressure and Water Hammer",
+  "keyword": "overpressure protection",
+  "subtitle": "Why gauges and transmitters fail from spikes and surges, how big a water hammer spike gets, and which snubbers, restrictors, protectors and seals stop the damage",
+  "meta_title": "Overpressure Protection for Gauges and Transmitters",
+  "meta_description": "Overpressure protection for pressure gauges and transmitters: EN 837 and ASME B40.100 limits, water hammer sums, snubbers, restrictors and protectors.",
+  "summary": "How overpressure and water hammer damage pressure gauges and transmitters, how large a surge can be, and which accessories protect the instrument.",
+  "card_title": "Overpressure and Water Hammer Protection",
+  "author": "SWME Technical Staff",
+  "published": "2026-11-30",
+  "status": "published",
+  "sort_order": 10,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "Four Ways to Protect a Pressure Instrument",
+    "alt": "Infographic of four overpressure protection methods: correct range, snubber or restrictor, overpressure protector and liquid filling or diaphragm seal",
+    "steps": [
+      [
+        "Correct range",
+        "Run between 25 and 75% of scale, or up to 50% with pulsation (ASME B40.100)."
+      ],
+      [
+        "Snubber or restrictor",
+        "A porous disc, piston or small orifice slows the pressure rise reaching the element."
+      ],
+      [
+        "Overpressure protector",
+        "A spring loaded valve closes at a set pressure and reopens as pressure falls."
+      ],
+      [
+        "Liquid fill or seal",
+        "Filling damps pointer swing; a diaphragm seal isolates and damps the gauge."
+      ]
+    ]
+  },
+  "slug": "instrument-overpressure-and-water-hammer-protection"
+}
