@@ -15,19 +15,15 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Flow Meter Accuracy: Percent of Reading vs Percent of Full Scale
 
 ## Level (level-measurement-guides)
-- [ ] How Submersible Hydrostatic Level Transmitters Work
 - [ ] Reflex vs Transparent Level Gauges
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Thermocouple Extension Wire vs Compensating Cable
 - [ ] How to Calibrate a Temperature Sensor with a Dry Block Calibrator
 
 ## Gas detection (gas-detection-guides)
-- [ ] Hazardous Area Zones 0, 1 and 2 and Gas Detector Selection
 - [ ] Ammonia Gas Detection in Refrigeration Plants
 
 ## Valves (industrial-valve-guides)
-- [ ] Pneumatic vs Electric Valve Actuators
 - [ ] Needle Valve vs Ball Valve
 
 ## Published
@@ -59,3 +55,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   tank-strapping-tables-explained, y-strainer-vs-basket-strainer
 - 2026-11-30: instrument-overpressure-and-water-hammer-protection, clamp-on-ultrasonic-flow-meter-basics,
   surface-temperature-measurement-on-pipes, gas-detection-in-confined-spaces
+- 2026-12-01: how-submersible-level-transmitters-work, pneumatic-vs-electric-valve-actuators,
+  thermocouple-extension-wire-vs-compensating-cable, hazardous-area-zones-and-gas-detector-selection

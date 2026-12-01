@@ -1,0 +1,38 @@
+{
+  "title": "Pneumatic vs Electric Valve Actuators: How They Work and How to Choose",
+  "keyword": "pneumatic vs electric actuators",
+  "subtitle": "Rack and pinion, scotch yoke and diaphragm actuators, electric motor duty classes, fail safe options, stroke speed, running cost and torque sizing",
+  "meta_title": "Pneumatic vs Electric Valve Actuators Compared",
+  "meta_description": "Pneumatic vs electric actuators: how each works, fail safe options, EN 15714 duty classes, stroke speed, air cost, torque sizing and a selection checklist.",
+  "summary": "How pneumatic and electric valve actuators work, where each one fits, and how to size the torque so the valve opens and closes every time.",
+  "card_title": "Pneumatic vs Electric Valve Actuators",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-01",
+  "status": "published",
+  "sort_order": 10,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "Four Questions That Pick the Actuator",
+    "alt": "Infographic with four questions for choosing between pneumatic and electric valve actuators: fail position, stroke speed, duty and available utilities",
+    "steps": [
+      [
+        "Fail position",
+        "Spring return air actuators fail safe with no extra cost. Electric needs a spring, battery or capacitor."
+      ],
+      [
+        "Stroke speed",
+        "Air actuators stroke in about 1 to 5 s. Electric units take about 15 to 120 s."
+      ],
+      [
+        "Duty",
+        "Air handles continuous cycling. Electric motors are limited by heat and rated by duty class."
+      ],
+      [
+        "Utilities",
+        "Air needs a compressor and dry instrument air. Electric needs only power, which suits remote sites."
+      ]
+    ]
+  },
+  "slug": "pneumatic-vs-electric-valve-actuators"
+}

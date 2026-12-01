@@ -1,0 +1,40 @@
+{
+  "title": "Thermocouple Extension Wire vs Compensating Cable",
+  "keyword": "thermocouple extension wire",
+  "subtitle": "What IEC 60584 Part 3 says about extension and compensating cables, tolerance classes, temperature limits, colour codes, polarity errors and when each one fits",
+  "meta_title": "Thermocouple Extension Wire vs Compensating Cable",
+  "meta_description": "Thermocouple extension wire vs compensating cable: IEC and ASTM tolerances, temperature limits, colour codes, copper and polarity errors, and how to choose.",
+  "summary": "Why a thermocouple needs its own cable back to the instrument, how extension and compensating grades differ, and the wiring errors that shift a reading.",
+  "card_title": "Extension Wire vs Compensating Cable",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-01",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Extension vs Compensating Cable",
+    "alt": "Infographic comparing thermocouple extension cable and compensating cable on alloy, code, temperature limit and cost",
+    "columns": [
+      [
+        "Extension (X)",
+        [
+          "Same nominal alloy as the thermocouple",
+          "Codes such as KX, JX, TX, NX",
+          "IEC range minus 25 to 200 °C for K, J, E and N",
+          "Costs more than compensating"
+        ]
+      ],
+      [
+        "Compensating (C)",
+        [
+          "Cheaper alloys that match the EMF over a limited range",
+          "Codes such as KCA, KCB, RCA, SCB",
+          "0 to 100 °C or 0 to 150 °C for K types",
+          "The only option for R, S and B"
+        ]
+      ]
+    ]
+  },
+  "slug": "thermocouple-extension-wire-vs-compensating-cable"
+}

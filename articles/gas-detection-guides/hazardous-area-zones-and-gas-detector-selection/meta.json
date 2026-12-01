@@ -1,0 +1,44 @@
+{
+  "title": "Hazardous Area Zones 0, 1 and 2 and Gas Detector Selection",
+  "keyword": "hazardous area zones",
+  "subtitle": "Zone definitions, equipment protection levels, gas groups, temperature classes, protection concepts, how to read an Ex marking and what to check before buying a gas detector",
+  "meta_title": "Hazardous Area Zones and Gas Detector Selection",
+  "meta_description": "Hazardous area zones 0, 1 and 2 explained: EPLs, gas groups IIA to IIC, T classes, Ex d and Ex i, reading Ex markings and choosing a gas detector.",
+  "summary": "What Zones 0, 1 and 2 mean, how they map to equipment protection levels, and how to read an Ex marking so the gas detector suits the area.",
+  "card_title": "Hazardous Area Zones and Gas Detectors",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-01",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "Gas Zones and the Equipment They Need",
+    "alt": "Infographic of hazardous area zones from Zone 0 with the highest likelihood of an explosive atmosphere down to Zone 2 and the safe area, with the equipment protection level each needs",
+    "top_label": "Most likely",
+    "bottom_label": "Least likely",
+    "levels": [
+      [
+        "Zone 0",
+        "Present continuously or for long periods. Needs EPL Ga, ATEX Category 1G.",
+        0.9
+      ],
+      [
+        "Zone 1",
+        "Likely in normal operation occasionally. Needs EPL Gb or Ga, Category 2G or 1G.",
+        0.63
+      ],
+      [
+        "Zone 2",
+        "Not likely in normal operation, short periods only. EPL Gc or better, Category 3G.",
+        0.36
+      ],
+      [
+        "Safe area",
+        "Outside the classified zones.",
+        0.09
+      ]
+    ]
+  },
+  "slug": "hazardous-area-zones-and-gas-detector-selection"
+}

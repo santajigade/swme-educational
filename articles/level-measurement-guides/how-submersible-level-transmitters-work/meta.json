@@ -1,0 +1,38 @@
+{
+  "title": "How Submersible Level Transmitters Work: Principle, Venting and Installation",
+  "keyword": "submersible level transmitter",
+  "subtitle": "Hydrostatic pressure, the vent tube in the cable, density effects, typical specifications, mounting in wells and wet wells, and the faults that cause drift",
+  "meta_title": "How Submersible Level Transmitters Work",
+  "meta_description": "How a submersible level transmitter measures hydrostatic pressure, why the vent tube matters, density errors, specifications, installation and troubleshooting.",
+  "summary": "How a hydrostatic probe hung in a tank, well or wet well turns the pressure of the liquid above it into a level signal, and how to install it so it stays accurate.",
+  "card_title": "How Submersible Level Transmitters Work",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-01",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "From Liquid Column to 4 to 20 mA",
+    "alt": "Infographic showing how a submersible level transmitter works: liquid column, hydrostatic pressure on the diaphragm, vent tube reference, and the 4 to 20 mA level signal",
+    "steps": [
+      [
+        "Liquid column",
+        "Only the height of liquid above the probe counts. Tank shape does not."
+      ],
+      [
+        "Pressure",
+        "The diaphragm sees p = ρ × g × h. 10 m of water is about 1 bar."
+      ],
+      [
+        "Vent tube",
+        "Air pressure reaches the back of the cell through the cable, so the reading is gauge."
+      ],
+      [
+        "Signal",
+        "The electronics send 4 to 20 mA in proportion to level."
+      ]
+    ]
+  },
+  "slug": "how-submersible-level-transmitters-work"
+}
