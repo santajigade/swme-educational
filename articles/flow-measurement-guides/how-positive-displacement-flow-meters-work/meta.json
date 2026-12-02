@@ -1,0 +1,44 @@
+{
+  "title": "How Positive Displacement Flow Meters Work: Types, Slip and Installation",
+  "keyword": "positive displacement flow meter",
+  "subtitle": "Oval gear, nutating disc, piston, vane, screw and diaphragm meters, why viscosity helps, what slip does at low flow, K factors, custody transfer and the strainer and air eliminator every PD meter needs",
+  "meta_title": "How Positive Displacement Flow Meters Work",
+  "meta_description": "How a positive displacement flow meter measures volume: oval gear, piston, vane, screw and disc types, slip, viscosity, K factor, proving and installation.",
+  "summary": "How positive displacement meters cut a liquid stream into fixed volumes and count them, which type suits which job, and how to install one so it stays accurate.",
+  "card_title": "How Positive Displacement Flow Meters Work",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-02",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "Accuracy Across PD Meter Types",
+    "alt": "Infographic ranking positive displacement flow meter types by quoted accuracy: nutating disc water meters, diaphragm gas meters, oscillating piston meters and screw meters",
+    "top_label": "Tighter",
+    "bottom_label": "Wider",
+    "levels": [
+      [
+        "Nutating disc",
+        "Badger Meter quotes ±1.5% for its disc meters. AWWA water meters need ±2%.",
+        0.12
+      ],
+      [
+        "Diaphragm gas",
+        "About ±1% of reading over a 200:1 range in household gas service.",
+        0.35
+      ],
+      [
+        "Oscillating piston",
+        "About ±0.5% of reading on viscous liquids, up to ±2% on thin ones.",
+        0.6
+      ],
+      [
+        "Screw meter",
+        "KRAL quotes ±0.1% of measured value with ±0.01% repeatability.",
+        0.88
+      ]
+    ]
+  },
+  "slug": "how-positive-displacement-flow-meters-work"
+}

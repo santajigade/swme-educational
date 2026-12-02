@@ -1,0 +1,42 @@
+{
+  "title": "Reflex vs Transparent Level Gauges: How They Work and When to Use Each",
+  "keyword": "reflex vs transparent level gauges",
+  "subtitle": "Prism glass and total reflection, through vision with an illuminator, steam service and mica shields, pressure ratings, ball check gauge cocks, glass replacement and torque",
+  "meta_title": "Reflex vs Transparent Level Gauges Compared",
+  "meta_description": "Reflex vs transparent level gauges: how prism and through vision glass work, which fluids suit each, steam and mica shields, ratings, valves and maintenance.",
+  "summary": "How reflex and transparent glass level gauges show the liquid level, which one suits clean liquids, interfaces, corrosive fluids and boiler steam, and how to keep the glass safe.",
+  "card_title": "Reflex vs Transparent Level Gauges",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-02",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Reflex or Transparent?",
+    "alt": "Infographic comparing reflex and transparent glass level gauges: how each shows the level, which fluids suit it and their pressure limits",
+    "columns": [
+      [
+        "Reflex",
+        [
+          "One prism glass per section",
+          "Liquid dark, vapour silver",
+          "Clean, colourless liquids",
+          "No interface reading",
+          "Never fitted with shields"
+        ]
+      ],
+      [
+        "Transparent",
+        [
+          "Two flat glasses, light from behind",
+          "Shows colour and interface",
+          "Dirty, viscous, corrosive fluids",
+          "Mica shields for boiler steam",
+          "Illuminator for dark areas"
+        ]
+      ]
+    ]
+  },
+  "slug": "reflex-vs-transparent-level-gauges"
+}

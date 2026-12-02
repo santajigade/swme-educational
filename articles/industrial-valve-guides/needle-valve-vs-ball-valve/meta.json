@@ -1,0 +1,38 @@
+{
+  "title": "Needle Valve vs Ball Valve: How They Work and Where Each Fits",
+  "keyword": "needle valve vs ball valve",
+  "subtitle": "Conical stem tips and fine threads against a quarter turn ball, flow capacity in Cv, throttling, shutoff, pressure and temperature limits, instrument standards and installation",
+  "meta_title": "Needle Valve vs Ball Valve: Differences Explained",
+  "meta_description": "Needle valve vs ball valve: how each works, Cv and flow, throttling vs shutoff, pressure and temperature ratings, MSS SP 99 and API 608, and installation.",
+  "summary": "How needle valves and ball valves work, why one meters and the other isolates, and how to choose between them for instrument, sampling and process lines.",
+  "card_title": "Needle Valve vs Ball Valve",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-02",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "Needle Valve vs Ball Valve at a Glance",
+    "alt": "Infographic comparing needle valves and ball valves on operation, flow capacity, throttling and shutoff",
+    "steps": [
+      [
+        "Operation",
+        "Ball: a 90° turn. Needle: about 8 to 9 turns from closed to open with a regulating tip."
+      ],
+      [
+        "Flow capacity",
+        "At 1/4 inch, a Swagelok needle valve can be Cv 0.09 and a ball valve Cv 0.60 to 0.90."
+      ],
+      [
+        "Throttling",
+        "Needle valves meter flow finely. A part open ball valve erodes its seat."
+      ],
+      [
+        "Shutoff",
+        "Soft seat ball valves are bubble tight. On needle valves a soft tip gives bubble tight gas shutoff."
+      ]
+    ]
+  },
+  "slug": "needle-valve-vs-ball-valve"
+}

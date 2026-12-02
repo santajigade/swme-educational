@@ -7,24 +7,32 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Pressure Gauge Accuracy Classes Explained (EN 837 and ASME B40.100)
 - [ ] Liquid Filled vs Dry Pressure Gauges
+- [ ] How to Calibrate a Pressure Transmitter
+- [ ] Pressure Transmitter Turndown and Accuracy Explained
 
 ## Flow (flow-measurement-guides)
-- [ ] How Positive Displacement Flow Meters Work
 - [ ] Flow Meter Accuracy: Percent of Reading vs Percent of Full Scale
+- [ ] Thermal Mass Flow Meter Working Principle
+- [ ] Magnetic Flow Meter Grounding and Installation
 
 ## Level (level-measurement-guides)
-- [ ] Reflex vs Transparent Level Gauges
+- [ ] Displacer Level Transmitter Working Principle
+- [ ] Bubbler Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
 - [ ] How to Calibrate a Temperature Sensor with a Dry Block Calibrator
+- [ ] Thermocouple Cold Junction Compensation Explained
+- [ ] Mineral Insulated Thermocouple Cable Explained
 
 ## Gas detection (gas-detection-guides)
 - [ ] Ammonia Gas Detection in Refrigeration Plants
+- [ ] Carbon Monoxide Gas Detection in Industrial Plants
+- [ ] Combustible Gas Detector Response Factors and Cross Calibration
 
 ## Valves (industrial-valve-guides)
-- [ ] Needle Valve vs Ball Valve
+- [ ] Plug Valve Types Explained
+- [ ] API 598 Valve Testing Explained
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -57,3 +65,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   surface-temperature-measurement-on-pipes, gas-detection-in-confined-spaces
 - 2026-12-01: how-submersible-level-transmitters-work, pneumatic-vs-electric-valve-actuators,
   thermocouple-extension-wire-vs-compensating-cable, hazardous-area-zones-and-gas-detector-selection
+- 2026-12-02: pressure-gauge-accuracy-classes-explained, how-positive-displacement-flow-meters-work,
+  reflex-vs-transparent-level-gauges, needle-valve-vs-ball-valve

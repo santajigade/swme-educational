@@ -1,0 +1,38 @@
+{
+  "title": "Pressure Gauge Accuracy Classes Explained: EN 837 and ASME B40.100",
+  "keyword": "pressure gauge accuracy class",
+  "subtitle": "What class 1.0 or Grade A really allows, how error as a percent of span turns into bar at your working point, the temperature effect, and how to pick a range and a test standard",
+  "meta_title": "Pressure Gauge Accuracy Classes: EN 837 vs ASME",
+  "meta_description": "Pressure gauge accuracy class explained: EN 837 classes, ASME B40.100 grades, percent of span vs reading, temperature error, range choice and test gauges.",
+  "summary": "How EN 837 classes and ASME B40.100 grades define the error a pressure gauge may show, and how to turn that into a real tolerance at your working pressure.",
+  "card_title": "Pressure Gauge Accuracy Classes Explained",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-02",
+  "status": "published",
+  "sort_order": 11,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "From Accuracy Class to Real Tolerance",
+    "alt": "Infographic in four steps showing how to turn a pressure gauge accuracy class into a tolerance: take the span, apply the class, check where the reading sits on the scale, then add the temperature effect",
+    "steps": [
+      [
+        "Take the span",
+        "Class and grade figures are a percent of the full scale range, not of the reading."
+      ],
+      [
+        "Apply the class",
+        "Class 1.6 on a 0 to 10 bar gauge allows ±0.16 bar anywhere on the dial."
+      ],
+      [
+        "Check the scale position",
+        "ASME Grades A to C allow more error in the first and last quarter than in the middle half."
+      ],
+      [
+        "Add temperature",
+        "Away from 20 °C a typical EN 837 gauge can drift a further 0.4% of span for every 10 K."
+      ]
+    ]
+  },
+  "slug": "pressure-gauge-accuracy-classes-explained"
+}
