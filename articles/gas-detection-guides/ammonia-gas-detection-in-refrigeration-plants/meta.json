@@ -1,0 +1,38 @@
+{
+  "title": "Ammonia Gas Detection in Refrigeration Plants: Alarm Levels, Sensors and Placement",
+  "keyword": "ammonia gas detection",
+  "subtitle": "How R717 behaves when it leaks, exposure limits, IIAR 2, EN 378 and ISO 5149 alarm levels, which sensor suits which range, where to mount detectors and how often to test them",
+  "meta_title": "Ammonia Gas Detection in Refrigeration Plants",
+  "meta_description": "Ammonia gas detection for refrigeration: exposure limits, IIAR 2 and EN 378 alarm levels, electrochemical vs catalytic sensors, placement and calibration.",
+  "summary": "What ammonia refrigeration plants need from their gas detectors: alarm setpoints from IIAR 2 and EN 378, sensor choice, mounting height, cold room duty and test intervals.",
+  "card_title": "Ammonia Gas Detection in Refrigeration",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-03",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "IIAR 2 Machinery Room Alarm Levels",
+    "alt": "Infographic grid with four cards: 25 ppm alarm, 150 ppm emergency ventilation, 40,000 ppm equipment shutdown, and alarms that latch until reset",
+    "steps": [
+      [
+        "25 ppm: alarm",
+        "Audible and visual alarms, plus a signal to a monitored location."
+      ],
+      [
+        "150 ppm: ventilation",
+        "Emergency ventilation starts."
+      ],
+      [
+        "40,000 ppm: shutdown",
+        "Compressors, pumps and normally closed valves are de energised."
+      ],
+      [
+        "Latch until reset",
+        "Alarms at 150 ppm and above latch until reset inside the machinery room."
+      ]
+    ]
+  },
+  "slug": "ammonia-gas-detection-in-refrigeration-plants"
+}

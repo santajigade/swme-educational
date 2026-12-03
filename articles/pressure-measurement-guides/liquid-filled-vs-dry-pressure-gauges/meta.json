@@ -1,0 +1,40 @@
+{
+  "title": "Liquid Filled vs Dry Pressure Gauges: When to Fill and With What",
+  "keyword": "liquid filled pressure gauge",
+  "subtitle": "What case filling does against vibration and pulsation, glycerine, silicone and halocarbon fills and their temperature limits, venting, oxidising media and when a dry gauge is the better buy",
+  "meta_title": "Liquid Filled vs Dry Pressure Gauges: How to Choose",
+  "meta_description": "Liquid filled pressure gauge vs dry gauge: vibration test data, glycerine and silicone limits, venting, oxygen service, case safety and when dry is enough.",
+  "summary": "When a pressure gauge needs a liquid filled case, which fill suits your temperature and medium, how to vent it, and where a dry gauge does the job for less.",
+  "card_title": "Liquid Filled vs Dry Pressure Gauges",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-03",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Liquid Filled vs Dry Gauges",
+    "alt": "Infographic comparing liquid filled and dry pressure gauges on vibration, temperature range, oxidising media and cost",
+    "columns": [
+      [
+        "Liquid filled",
+        [
+          "Fill damps pointer flutter from vibration and pulsation",
+          "Lubricates the movement and keeps out moisture",
+          "Glycerine fill is limited by cold and by heat",
+          "Costs more up front"
+        ]
+      ],
+      [
+        "Dry",
+        [
+          "Lower cost, can often be filled later",
+          "Suits steady pressure with little vibration",
+          "Ashcroft rates dry cases from minus 40 to 121 °C",
+          "No fill to react with oxygen or chlorine"
+        ]
+      ]
+    ]
+  },
+  "slug": "liquid-filled-vs-dry-pressure-gauges"
+}

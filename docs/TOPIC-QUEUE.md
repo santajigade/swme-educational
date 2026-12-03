@@ -7,12 +7,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Liquid Filled vs Dry Pressure Gauges
 - [ ] How to Calibrate a Pressure Transmitter
 - [ ] Pressure Transmitter Turndown and Accuracy Explained
 
 ## Flow (flow-measurement-guides)
-- [ ] Flow Meter Accuracy: Percent of Reading vs Percent of Full Scale
 - [ ] Thermal Mass Flow Meter Working Principle
 - [ ] Magnetic Flow Meter Grounding and Installation
 
@@ -21,12 +19,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Bubbler Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
-- [ ] How to Calibrate a Temperature Sensor with a Dry Block Calibrator
 - [ ] Thermocouple Cold Junction Compensation Explained
 - [ ] Mineral Insulated Thermocouple Cable Explained
 
 ## Gas detection (gas-detection-guides)
-- [ ] Ammonia Gas Detection in Refrigeration Plants
 - [ ] Carbon Monoxide Gas Detection in Industrial Plants
 - [ ] Combustible Gas Detector Response Factors and Cross Calibration
 
@@ -67,3 +63,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   thermocouple-extension-wire-vs-compensating-cable, hazardous-area-zones-and-gas-detector-selection
 - 2026-12-02: pressure-gauge-accuracy-classes-explained, how-positive-displacement-flow-meters-work,
   reflex-vs-transparent-level-gauges, needle-valve-vs-ball-valve
+- 2026-12-03: liquid-filled-vs-dry-pressure-gauges, flow-meter-accuracy-percent-of-reading-vs-full-scale,
+  how-to-calibrate-a-temperature-sensor-with-a-dry-block-calibrator, ammonia-gas-detection-in-refrigeration-plants

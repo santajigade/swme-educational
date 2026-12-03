@@ -1,0 +1,38 @@
+{
+  "title": "Flow Meter Accuracy: Percent of Reading vs Percent of Full Scale",
+  "keyword": "flow meter accuracy",
+  "subtitle": "How percent of reading, percent of full scale and combined specifications turn into real error at your flow rate, with worked examples, zero stability, the DP square root effect and the VDI/VDE 3513 rule for variable area meters",
+  "meta_title": "Flow Meter Accuracy: % of Reading vs % of Full Scale",
+  "meta_description": "Flow meter accuracy explained: percent of reading vs full scale, combined specs, Coriolis zero stability, DP square root error, rotameter classes and examples.",
+  "summary": "Why two meters with the same 1% accuracy can differ tenfold at low flow, and how to turn any datasheet figure into the error at your own flow rate.",
+  "card_title": "Flow Meter Accuracy: % of Reading vs % FS",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-03",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "From Datasheet Figure to Real Flow Error",
+    "alt": "Infographic in four steps showing how to turn a flow meter accuracy figure into the error at your flow rate: read the basis, convert to units, divide by your flow, then add installation and signal chain errors",
+    "steps": [
+      [
+        "Read the basis",
+        "Is the figure a percent of reading, of full scale, of span, or a mix of both?"
+      ],
+      [
+        "Convert to units",
+        "1% of a 100 L/min full scale is ±1 L/min at every flow rate."
+      ],
+      [
+        "Divide by your flow",
+        "At 10 L/min that ±1 L/min becomes ±10% of reading."
+      ],
+      [
+        "Add the rest of the loop",
+        "Transmitter, input card and installation add to the meter's own figure."
+      ]
+    ]
+  },
+  "slug": "flow-meter-accuracy-percent-of-reading-vs-full-scale"
+}

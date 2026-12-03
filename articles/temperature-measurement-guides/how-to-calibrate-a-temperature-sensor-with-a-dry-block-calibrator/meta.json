@@ -1,0 +1,38 @@
+{
+  "title": "How to Calibrate a Temperature Sensor with a Dry Block Calibrator",
+  "keyword": "dry block calibrator",
+  "subtitle": "Choosing the block and insert, immersion depth, internal vs external reference, stabilisation, test points, loop checks on transmitters and the mistakes that add whole degrees of error",
+  "meta_title": "Dry Block Calibrator: How to Calibrate a Temperature Sensor",
+  "meta_description": "How to calibrate RTDs, thermocouples and transmitters with a dry block calibrator: insert fit, immersion depth, external reference, test points and mistakes.",
+  "summary": "A practical procedure for checking RTDs, thermocouples and temperature transmitters in a dry block, with the immersion, insert and reference rules that decide the result.",
+  "card_title": "Calibrating with a Dry Block Calibrator",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-03",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "Dry Block Calibration in Four Moves",
+    "alt": "Infographic in four connected boxes: fit the insert, immerse deep enough, wait for stability, then compare and adjust",
+    "steps": [
+      [
+        "Fit the insert",
+        "Hole no more than 0.5 mm larger than the probe."
+      ],
+      [
+        "Immerse deep enough",
+        "At least 15 diameters plus the element length."
+      ],
+      [
+        "Wait for stability",
+        "Read only when the reference and sensor have settled."
+      ],
+      [
+        "Compare and adjust",
+        "As found, adjust, as left, at 3 to 5 points."
+      ]
+    ]
+  },
+  "slug": "how-to-calibrate-a-temperature-sensor-with-a-dry-block-calibrator"
+}
