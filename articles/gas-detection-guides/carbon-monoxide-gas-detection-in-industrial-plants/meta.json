@@ -1,0 +1,43 @@
+{
+  "title": "Carbon Monoxide Gas Detection in Industrial Plants: Limits, Sensors and Alarm Levels",
+  "keyword": "carbon monoxide gas detection",
+  "subtitle": "Where CO comes from on site, exposure limits from OSHA, NIOSH, ACGIH and the EU, what each concentration does to people, electrochemical sensors and hydrogen interference, alarm setpoints, placement and testing",
+  "meta_title": "Carbon Monoxide Gas Detection in Industrial Plants",
+  "meta_description": "Carbon monoxide gas detection for plants: exposure limits, health effects, H2 compensated sensors, typical alarm setpoints, mounting height and bump testing.",
+  "summary": "What plants need to know about CO: limits from OSHA, NIOSH, ACGIH and the EU, how electrochemical sensors work, hydrogen cross sensitivity, alarm levels and placement.",
+  "card_title": "Carbon Monoxide Gas Detection",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-04",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Hydrogen Interference on CO Sensors",
+    "alt": "Infographic comparing three CO sensor types exposed to 100 ppm hydrogen: a standard CO sensor reads about 22 ppm, a CO/H2 low sensor 5% or less, and a CO/H2 null sensor 1% or less",
+    "columns": [
+      [
+        "Standard CO",
+        [
+          "100 ppm H₂ reads as about 22 ppm CO",
+          "Three electrodes in a common electrolyte"
+        ]
+      ],
+      [
+        "CO/H₂ low",
+        [
+          "Reads 5% or less of the H₂ present",
+          "Two electrodes plus a catalyst"
+        ]
+      ],
+      [
+        "CO/H₂ null",
+        [
+          "Reads 1% or less of the H₂ present",
+          "Four electrodes; subtracts the H₂ signal"
+        ]
+      ]
+    ]
+  },
+  "slug": "carbon-monoxide-gas-detection-in-industrial-plants"
+}

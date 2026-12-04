@@ -15,19 +15,15 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Magnetic Flow Meter Grounding and Installation
 
 ## Level (level-measurement-guides)
-- [ ] Displacer Level Transmitter Working Principle
 - [ ] Bubbler Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Thermocouple Cold Junction Compensation Explained
 - [ ] Mineral Insulated Thermocouple Cable Explained
 
 ## Gas detection (gas-detection-guides)
-- [ ] Carbon Monoxide Gas Detection in Industrial Plants
 - [ ] Combustible Gas Detector Response Factors and Cross Calibration
 
 ## Valves (industrial-valve-guides)
-- [ ] Plug Valve Types Explained
 - [ ] API 598 Valve Testing Explained
 
 ## Published
@@ -65,3 +61,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   reflex-vs-transparent-level-gauges, needle-valve-vs-ball-valve
 - 2026-12-03: liquid-filled-vs-dry-pressure-gauges, flow-meter-accuracy-percent-of-reading-vs-full-scale,
   how-to-calibrate-a-temperature-sensor-with-a-dry-block-calibrator, ammonia-gas-detection-in-refrigeration-plants
+- 2026-12-04: displacer-level-transmitter-working-principle, plug-valve-types-explained,
+  thermocouple-cold-junction-compensation-explained, carbon-monoxide-gas-detection-in-industrial-plants

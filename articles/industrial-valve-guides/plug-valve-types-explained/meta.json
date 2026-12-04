@@ -1,0 +1,42 @@
+{
+  "title": "Plug Valve Types Explained: Lubricated, Sleeved, Lined, Eccentric and Multiport",
+  "keyword": "plug valve",
+  "subtitle": "How a quarter turn plug seals, the main plug valve types and where each one fits, port patterns, the standards that apply, torque, and how to install eccentric plug valves the right way round",
+  "meta_title": "Plug Valve Types Explained",
+  "meta_description": "Plug valve types compared: lubricated, PTFE sleeved, PFA lined, eccentric, expanding plug and multiport, with ports, standards, torque and selection tips.",
+  "summary": "Lubricated, sleeved, lined, eccentric, expanding and multiport plug valves: how each seals, where it fits, the standards behind it and the mistakes to avoid.",
+  "card_title": "Plug Valve Types Explained",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-04",
+  "status": "published",
+  "sort_order": 12,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "Five Plug Valve Types and How They Seal",
+    "alt": "Infographic with five plug valve types and how each seals: lubricated with sealant, PTFE sleeved, PFA lined, eccentric for wastewater and sludge, and expanding plug for double block and bleed",
+    "steps": [
+      [
+        "Lubricated",
+        "Sealant injected around the plug seals metal seats and lowers torque."
+      ],
+      [
+        "PTFE sleeved",
+        "The sleeve is the seal, and there are no body cavities for media to build up in."
+      ],
+      [
+        "PFA lined",
+        "Body and plug lined with PFA, and every liner spark tested."
+      ],
+      [
+        "Eccentric",
+        "The plug lifts off the seat; water, wastewater, sewage and sludge."
+      ],
+      [
+        "Expanding plug",
+        "Slips retract before turning; double block and bleed."
+      ]
+    ]
+  },
+  "slug": "plug-valve-types-explained"
+}

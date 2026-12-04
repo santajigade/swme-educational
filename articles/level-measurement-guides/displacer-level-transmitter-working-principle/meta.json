@@ -1,0 +1,38 @@
+{
+  "title": "Displacer Level Transmitter Working Principle: Buoyancy, Torque Tubes and Calibration",
+  "keyword": "displacer level transmitter",
+  "subtitle": "How Archimedes' principle turns liquid level into a force, torque tube and range spring designs, a worked buoyancy example, interface service, calibration and the faults that cause drift",
+  "meta_title": "Displacer Level Transmitter Working Principle",
+  "meta_description": "How a displacer level transmitter works: buoyancy, torque tube vs range spring, worked example, interface level, specific gravity effects and calibration.",
+  "summary": "How a displacer hung in a cage turns liquid level into a buoyant force, how torque tube and spring designs measure it, and how to calibrate and troubleshoot one.",
+  "card_title": "Displacer Level Transmitter Working Principle",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-04",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "What a Displacer Level Transmitter Measures",
+    "alt": "Infographic grid with four cards: buoyant force equals the weight of displaced liquid, the displacer never floats, the force depends on specific gravity, and a torque tube or spring turns force into a 4 to 20 mA signal",
+    "steps": [
+      [
+        "Buoyant force",
+        "Equal to the weight of the liquid the displacer pushes aside."
+      ],
+      [
+        "It never floats",
+        "Apparent weight is lowest when fully covered, the 100% point."
+      ],
+      [
+        "Density matters",
+        "The force is directly proportional to the liquid's density."
+      ],
+      [
+        "Force to signal",
+        "A torque tube or a range spring turns the force into 4 to 20 mA."
+      ]
+    ]
+  },
+  "slug": "displacer-level-transmitter-working-principle"
+}

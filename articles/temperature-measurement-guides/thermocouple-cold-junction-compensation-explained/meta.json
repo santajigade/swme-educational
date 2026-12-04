@@ -1,0 +1,44 @@
+{
+  "title": "Thermocouple Cold Junction Compensation Explained, with a Worked Type K Example",
+  "keyword": "cold junction compensation",
+  "subtitle": "Why a thermocouple only measures a temperature difference, how instruments add the reference junction back, a worked example from the NIST Type K table, the errors that creep in and how to test it",
+  "meta_title": "Thermocouple Cold Junction Compensation Explained",
+  "meta_description": "Cold junction compensation explained: why thermocouples need it, a worked Type K example, why you add voltages not temperatures, error sources and testing.",
+  "summary": "Why every thermocouple reading depends on the temperature at the terminals, how transmitters correct for it in millivolts, and how to keep that correction accurate.",
+  "card_title": "Thermocouple Cold Junction Compensation",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-04",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "Type K emf on the NIST Table (0 °C Reference)",
+    "alt": "Infographic showing Type K thermocouple emf values from the NIST table: 20.644 mV at 500 °C, 12.209 mV at 300 °C, 4.096 mV at 100 °C and 1.000 mV at 25 °C, all against a 0 °C reference",
+    "top_label": "Hotter",
+    "bottom_label": "0 °C",
+    "levels": [
+      [
+        "500 °C: 20.644 mV",
+        "Hot junction in the worked example below.",
+        0.94
+      ],
+      [
+        "300 °C: 12.209 mV",
+        "Table value against a 0 °C reference.",
+        0.62
+      ],
+      [
+        "100 °C: 4.096 mV",
+        "Table value against a 0 °C reference.",
+        0.32
+      ],
+      [
+        "25 °C: 1.000 mV",
+        "A typical terminal temperature. This is the voltage the instrument adds back.",
+        0.06
+      ]
+    ]
+  },
+  "slug": "thermocouple-cold-junction-compensation-explained"
+}
