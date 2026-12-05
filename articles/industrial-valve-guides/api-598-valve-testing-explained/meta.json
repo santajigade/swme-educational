@@ -1,0 +1,50 @@
+{
+  "title": "API 598 Valve Testing Explained: Shell, Seat Tests, Durations and Leakage Rates",
+  "keyword": "API 598",
+  "subtitle": "What the 2023 edition covers, which tests apply to which valves, test pressures with a Class 300 worked example, minimum durations, allowable leakage and how it compares with API 6D and ISO 5208",
+  "meta_title": "API 598 Valve Testing Explained",
+  "meta_description": "API 598 valve testing explained: shell, backseat and closure tests, test pressures, a Class 300 example, minimum durations, leakage rates, API 6D and ISO 5208.",
+  "summary": "What API 598 requires when gate, globe, ball, plug, check and butterfly valves are pressure tested: tests, pressures, durations and allowable leakage.",
+  "card_title": "API 598 Valve Testing Explained",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-05",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Shell Test vs Seat Closure Test",
+    "alt": "Infographic comparing the API 598 shell test, which pressurises the whole body at 1.5 times the rating, with the closure tests, which check seat leakage at 1.1 times the rating or at 4 to 7 bar gas",
+    "steps": [
+      [
+        "Shell test",
+        "Pressurises the body, bonnet and joints."
+      ],
+      [
+        "Closure test",
+        "Checks leakage past the closed seat."
+      ]
+    ],
+    "columns": [
+      [
+        "Shell test",
+        [
+          "Required for every valve type",
+          "1.5 times the 38 °C rating",
+          "Proves body, bonnet and joints",
+          "No visible leakage allowed"
+        ]
+      ],
+      [
+        "Closure tests",
+        [
+          "Low pressure gas at 4 to 7 bar",
+          "High pressure at 1.1 times the rating",
+          "Proves the seat seals",
+          "Leakage limit depends on seat type and size"
+        ]
+      ]
+    ]
+  },
+  "slug": "api-598-valve-testing-explained"
+}

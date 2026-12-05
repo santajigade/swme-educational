@@ -1,0 +1,38 @@
+{
+  "title": "Bubbler Level Measurement Explained: Dip Tubes, Purge Rates and Accuracy",
+  "keyword": "bubbler level measurement",
+  "subtitle": "How a purge gas dip tube turns hydrostatic head into a pressure reading, purge rates from manufacturers, a worked example, closed tanks, density measurement and the faults that upset it",
+  "meta_title": "Bubbler Level Measurement Explained",
+  "meta_description": "How bubbler level measurement works: dip tube back pressure, purge rates, worked example, closed tanks, two tube density, accuracy, maintenance and faults.",
+  "summary": "How a bubbler uses purge gas and a dip tube to measure level in corrosive, dirty or remote tanks, with purge settings, a worked example and troubleshooting.",
+  "card_title": "Bubbler Level Measurement Explained",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-05",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "How a Bubbler Measures Level",
+    "alt": "Infographic in four steps: clean air or nitrogen is supplied, a regulator and rotameter hold a small steady purge, gas bubbles out of the dip tube tip, and the back pressure read by a transmitter equals the liquid head",
+    "steps": [
+      [
+        "Purge gas",
+        "Clean, dry air or nitrogen at about 10 psi above the maximum pressure."
+      ],
+      [
+        "Steady flow",
+        "A regulator and rotameter hold a small, constant purge."
+      ],
+      [
+        "Dip tube",
+        "Gas bubbles slowly out of the tube tip near the tank bottom."
+      ],
+      [
+        "Back pressure",
+        "The pressure in the tube equals the liquid head above the tip."
+      ]
+    ]
+  },
+  "slug": "bubbler-level-measurement-explained"
+}

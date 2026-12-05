@@ -1,0 +1,39 @@
+{
+  "title": "How to Calibrate a Pressure Transmitter: Equipment, Test Points and Trims",
+  "keyword": "pressure transmitter calibration",
+  "subtitle": "The reference you need, isolating through a manifold, a five point up and down test, zero, sensor and output trims, a worked error calculation and how often to calibrate",
+  "meta_title": "How to Calibrate a Pressure Transmitter",
+  "meta_description": "Pressure transmitter calibration step by step: reference accuracy, manifold isolation, five point test, zero, sensor and 4 to 20 mA trims, intervals.",
+  "summary": "A practical procedure for pressure transmitter calibration: equipment, manifold isolation, as found and as left tests, trims, a worked example and intervals.",
+  "card_title": "How to Calibrate a Pressure Transmitter",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-05",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "How Often to Calibrate (ISA guidance)",
+    "alt": "Infographic ranking pressure transmitter calibration intervals from ISA: indoor direct mounted every 4 to 6 years, outdoor every 1 to 4 years, remote seal or pressure swings halve the interval",
+    "top_label": "Longer",
+    "bottom_label": "Shorter",
+    "levels": [
+      [
+        "Indoors, stable process",
+        "Direct mounted transmitter: every 4 to 6 years.",
+        0.85
+      ],
+      [
+        "Outdoors",
+        "Direct mounted transmitter: every 1 to 4 years.",
+        0.5
+      ],
+      [
+        "Remote seal or pressure swings",
+        "Halve the interval, for example 4 to 6 years becomes 2 to 3 years.",
+        0.15
+      ]
+    ]
+  },
+  "slug": "how-to-calibrate-a-pressure-transmitter"
+}

@@ -7,24 +7,32 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] How to Calibrate a Pressure Transmitter
 - [ ] Pressure Transmitter Turndown and Accuracy Explained
+- [ ] 2 Wire vs 4 Wire Pressure Transmitter Wiring
+- [ ] Vacuum Gauge Types Explained
 
 ## Flow (flow-measurement-guides)
-- [ ] Thermal Mass Flow Meter Working Principle
 - [ ] Magnetic Flow Meter Grounding and Installation
+- [ ] Venturi Tube vs Orifice Plate
+- [ ] Flow Meter Calibration Methods
 
 ## Level (level-measurement-guides)
-- [ ] Bubbler Level Measurement Explained
+- [ ] Magnetostrictive Level Transmitter Working Principle
+- [ ] Level Measurement in Silos and Bulk Solids
 
 ## Temperature (temperature-measurement-guides)
 - [ ] Mineral Insulated Thermocouple Cable Explained
+- [ ] Thermowell Wake Frequency Calculation Explained
+- [ ] RTD 2 Wire vs 3 Wire vs 4 Wire Connections
 
 ## Gas detection (gas-detection-guides)
 - [ ] Combustible Gas Detector Response Factors and Cross Calibration
+- [ ] Infrared Gas Detector Working Principle
+- [ ] Hydrogen Gas Detection in Industrial Plants
 
 ## Valves (industrial-valve-guides)
-- [ ] API 598 Valve Testing Explained
+- [ ] Pressure Reducing Valve Working Principle
+- [ ] Knife Gate Valve Applications Explained
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -63,3 +71,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   how-to-calibrate-a-temperature-sensor-with-a-dry-block-calibrator, ammonia-gas-detection-in-refrigeration-plants
 - 2026-12-04: displacer-level-transmitter-working-principle, plug-valve-types-explained,
   thermocouple-cold-junction-compensation-explained, carbon-monoxide-gas-detection-in-industrial-plants
+- 2026-12-05: how-to-calibrate-a-pressure-transmitter, thermal-mass-flow-meter-working-principle,
+  bubbler-level-measurement-explained, api-598-valve-testing-explained

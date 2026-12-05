@@ -1,0 +1,38 @@
+{
+  "title": "Thermal Mass Flow Meter Working Principle: Heated Sensors, Accuracy and Installation",
+  "keyword": "thermal mass flow meter",
+  "subtitle": "How a heated RTD and a reference RTD measure gas mass flow, constant temperature difference vs constant power, insertion and inline designs, real accuracy figures, gas composition and straight runs",
+  "meta_title": "Thermal Mass Flow Meter Working Principle",
+  "meta_description": "How a thermal mass flow meter works: heated and reference RTDs, constant delta T, insertion vs inline, accuracy, gas composition and installation.",
+  "summary": "How a thermal mass flow meter measures gas mass flow with a heated sensor, what limits its accuracy, and how to install insertion and inline meters.",
+  "card_title": "Thermal Mass Flow Meter Working Principle",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-05",
+  "status": "published",
+  "sort_order": 13,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "From Heat Loss to Mass Flow",
+    "alt": "Infographic flow in four steps: a reference RTD reads gas temperature, a heated RTD is held a fixed amount hotter, gas molecules carry heat away, and the power needed becomes the mass flow signal",
+    "steps": [
+      [
+        "Reference RTD",
+        "Reads the gas temperature."
+      ],
+      [
+        "Heated RTD",
+        "Held a constant difference above it, typically 20 to 100 K."
+      ],
+      [
+        "Gas carries heat",
+        "More molecules flowing past take away more heat."
+      ],
+      [
+        "Power to flow",
+        "The power needed to hold the difference is the mass flow signal."
+      ]
+    ]
+  },
+  "slug": "thermal-mass-flow-meter-working-principle"
+}
