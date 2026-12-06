@@ -1,0 +1,38 @@
+{
+  "title": "Magnetic Flow Meter Grounding and Installation",
+  "keyword": "magnetic flow meter grounding",
+  "subtitle": "Why the liquid must sit at the meter's potential, when to use grounding rings, electrodes, lining protectors or straps, how to handle cathodic protection, and the full pipe, orientation and straight run rules that go with them",
+  "meta_title": "Magnetic Flow Meter Grounding and Installation Guide",
+  "meta_description": "Magnetic flow meter grounding by pipe type: rings, electrodes, straps, cathodic protection, orientation, straight runs and how to spot a bad ground.",
+  "summary": "How to ground a magmeter on metal, lined and plastic pipe, what changes on cathodically protected lines, and the installation rules that keep the signal clean.",
+  "card_title": "Magnetic Flow Meter Grounding",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-06",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "Grounding a Magmeter: Four Common Cases",
+    "alt": "Infographic grid of four magnetic flow meter grounding cases: conductive unlined pipe, lined or plastic pipe, low conductivity fluid and cathodically protected pipe",
+    "steps": [
+      [
+        "Bare metal pipe",
+        "The pipe already touches the liquid. Bond the meter flanges to the pipe flanges and to earth."
+      ],
+      [
+        "Lined or plastic pipe",
+        "The pipe cannot reach the liquid. Fit grounding rings, lining protectors or a grounding electrode."
+      ],
+      [
+        "Low conductivity fluid",
+        "Below 100 µS/cm Emerson prefers grounding rings to a grounding electrode."
+      ],
+      [
+        "Cathodic protection",
+        "Keep the meter off earth and bond the two pipe flanges to each other around it."
+      ]
+    ]
+  },
+  "slug": "magnetic-flow-meter-grounding-and-installation"
+}

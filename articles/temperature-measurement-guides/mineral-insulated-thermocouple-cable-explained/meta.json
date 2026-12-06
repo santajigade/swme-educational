@@ -1,0 +1,49 @@
+{
+  "title": "Mineral Insulated Thermocouple Cable Explained: Sheath, Junctions and Insulation Testing",
+  "keyword": "mineral insulated thermocouple",
+  "subtitle": "How MI cable is built, how sheath diameter and material set the temperature limit, grounded vs ungrounded vs exposed junctions, bend radius rules, moisture and the end seal, and how to test insulation resistance",
+  "meta_title": "Mineral Insulated Thermocouple Cable Explained",
+  "meta_description": "Mineral insulated thermocouple cable explained: MgO construction, sheath limits by diameter, junction types, bend radius, moisture sealing and IR testing.",
+  "summary": "How MI thermocouple cable is built, how to pick sheath size, material and junction, and how to keep moisture out and prove it with an insulation resistance test.",
+  "card_title": "Mineral Insulated Thermocouple Cable",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-06",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "MI Thermocouple Junction Types Compared",
+    "alt": "Infographic comparing grounded, ungrounded and exposed junctions in a mineral insulated thermocouple: grounded is fastest but picks up sheath noise, ungrounded is isolated and can be insulation tested, exposed is fastest of all but unprotected",
+    "columns": [
+      [
+        "Grounded",
+        [
+          "Junction welded to the sheath tip",
+          "Faster response",
+          "Sheath noise and ground loops reach the signal",
+          "Insulation resistance cannot be checked"
+        ]
+      ],
+      [
+        "Ungrounded",
+        [
+          "Junction isolated from the sheath in MgO",
+          "Slower; DwyerOmega multiplies time constants by 1.5",
+          "Blocks ground loops and noise",
+          "Insulation resistance can be tested"
+        ]
+      ],
+      [
+        "Exposed",
+        [
+          "Wires extend past the sheath end",
+          "Quick response",
+          "Open to oxidation, corrosion and noise",
+          "Not offered on the smallest sheaths"
+        ]
+      ]
+    ]
+  },
+  "slug": "mineral-insulated-thermocouple-cable-explained"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Pressure Transmitter Turndown and Accuracy Explained, with Datasheet Formulas",
+  "keyword": "pressure transmitter turndown",
+  "subtitle": "What URL, LRL, span and turndown mean, how manufacturers state accuracy once a transmitter is turned down, a worked example from a real datasheet and how to add up total probable error",
+  "meta_title": "Pressure Transmitter Turndown and Accuracy Explained",
+  "meta_description": "Pressure transmitter turndown explained: URL, span, datasheet accuracy formulas from ABB and Yokogawa, a worked example and total probable error by RSS.",
+  "summary": "How turning a transmitter down to a small span changes its accuracy, read from real datasheet formulas, with a worked example and total probable error.",
+  "card_title": "Pressure Transmitter Turndown and Accuracy",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-06",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "From Sensor Limit to Real Accuracy",
+    "alt": "Infographic in four steps: a Yokogawa EJX110S M capsule has a 100 kPa URL, it is calibrated 0 to 10 kPa for a 10 to 1 turndown, its reference accuracy of 0.035 percent of span holds down to a 5 kPa span, and adding temperature and static pressure effects by root sum square gives about 0.15 percent of span",
+    "steps": [
+      [
+        "Sensor limit",
+        "The M capsule has a URL of 100 kPa."
+      ],
+      [
+        "Calibrated span",
+        "Set 0 to 10 kPa, so turndown is 100 ÷ 10 = 10:1."
+      ],
+      [
+        "Reference accuracy",
+        "±0.035% of span holds down to a 5 kPa span (20:1)."
+      ],
+      [
+        "Real accuracy",
+        "Add temperature and static pressure by RSS: about ±0.15% of span."
+      ]
+    ]
+  },
+  "slug": "pressure-transmitter-turndown-and-accuracy-explained"
+}

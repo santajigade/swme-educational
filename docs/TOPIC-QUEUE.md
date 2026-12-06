@@ -7,12 +7,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Pressure Transmitter Turndown and Accuracy Explained
 - [ ] 2 Wire vs 4 Wire Pressure Transmitter Wiring
 - [ ] Vacuum Gauge Types Explained
 
 ## Flow (flow-measurement-guides)
-- [ ] Magnetic Flow Meter Grounding and Installation
 - [ ] Venturi Tube vs Orifice Plate
 - [ ] Flow Meter Calibration Methods
 
@@ -21,12 +19,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Level Measurement in Silos and Bulk Solids
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Mineral Insulated Thermocouple Cable Explained
 - [ ] Thermowell Wake Frequency Calculation Explained
 - [ ] RTD 2 Wire vs 3 Wire vs 4 Wire Connections
 
 ## Gas detection (gas-detection-guides)
-- [ ] Combustible Gas Detector Response Factors and Cross Calibration
 - [ ] Infrared Gas Detector Working Principle
 - [ ] Hydrogen Gas Detection in Industrial Plants
 
@@ -73,3 +69,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   thermocouple-cold-junction-compensation-explained, carbon-monoxide-gas-detection-in-industrial-plants
 - 2026-12-05: how-to-calibrate-a-pressure-transmitter, thermal-mass-flow-meter-working-principle,
   bubbler-level-measurement-explained, api-598-valve-testing-explained
+- 2026-12-06: pressure-transmitter-turndown-and-accuracy-explained, magnetic-flow-meter-grounding-and-installation,
+  mineral-insulated-thermocouple-cable-explained, combustible-gas-detector-response-factors

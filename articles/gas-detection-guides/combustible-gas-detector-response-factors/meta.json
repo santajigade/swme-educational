@@ -1,0 +1,38 @@
+{
+  "title": "Combustible Gas Detector Response Factors and Cross Calibration",
+  "keyword": "response factors",
+  "subtitle": "Why a %LEL detector reads each gas differently, how to apply a correction factor from the maker's table, a worked propane example, cross calibration with propane or pentane, and why infrared sensors need their own curves",
+  "meta_title": "Gas Detector Response Factors and Cross Calibration",
+  "meta_description": "LEL detector response factors explained: why gases read differently, a RAE correction factor table, worked propane example, pentane cross calibration and IR.",
+  "summary": "How to turn a methane scale %LEL reading into the gas you actually have, which calibration gas to choose, and where correction factors stop being reliable.",
+  "card_title": "Gas Detector Response Factors",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-06",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "Using a %LEL Correction Factor",
+    "alt": "Infographic in four steps: name the target gas, find its factor in the table for that exact sensor, multiply the reading by the factor, then calibrate on the target gas or set alarms on the corrected scale",
+    "steps": [
+      [
+        "Name the gas",
+        "List the flammable gases that can actually reach the detector."
+      ],
+      [
+        "Find its factor",
+        "Use the table for that exact sensor and calibration gas. RAE gives 1.4 for propane on methane."
+      ],
+      [
+        "Multiply",
+        "20 %LEL on the methane scale × 1.4 = 28 %LEL propane."
+      ],
+      [
+        "Calibrate or set alarms",
+        "Calibrate on the target gas where you can, or enter the factor and set alarms on the corrected scale."
+      ]
+    ]
+  },
+  "slug": "combustible-gas-detector-response-factors"
+}
