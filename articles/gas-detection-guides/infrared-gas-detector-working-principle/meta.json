@@ -1,0 +1,38 @@
+{
+  "title": "Infrared Gas Detector Working Principle",
+  "keyword": "infrared gas detector",
+  "subtitle": "How a point NDIR detector measures hydrocarbons and carbon dioxide with active and reference wavelengths, why it beats catalytic sensors in some duties, the gases it cannot see, published specifications and maintenance",
+  "meta_title": "Infrared Gas Detector Working Principle (NDIR)",
+  "meta_description": "How an infrared gas detector works: absorption at 3.3 and 4.26 µm, Beer Lambert law, dual wavelength design, IR vs catalytic, hydrogen limits, specs and upkeep.",
+  "summary": "The optics inside a point infrared detector, what it can and cannot detect, how it compares with catalytic sensors, and what to check during maintenance.",
+  "card_title": "Infrared Gas Detectors",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-07",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "Inside a Point Infrared Detector",
+    "alt": "Infographic flow: an infrared source sends light through the gas, hydrocarbons absorb near 3.3 micrometres, active and reference detectors measure what is left, and the ratio of the two gives the gas reading",
+    "steps": [
+      [
+        "IR source",
+        "A lamp or pulsed source sends broadband infrared through the gas path."
+      ],
+      [
+        "Gas absorbs",
+        "Hydrocarbons absorb near 3.3 µm, carbon dioxide near 4.26 µm."
+      ],
+      [
+        "Two detectors",
+        "Active filter at the gas band, reference filter where the gas does not absorb."
+      ],
+      [
+        "Ratio",
+        "Active ÷ reference gives the concentration and cancels dirt and lamp ageing."
+      ]
+    ]
+  },
+  "slug": "infrared-gas-detector-working-principle"
+}

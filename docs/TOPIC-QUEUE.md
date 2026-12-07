@@ -9,26 +9,34 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 ## Pressure (pressure-measurement-guides)
 - [ ] 2 Wire vs 4 Wire Pressure Transmitter Wiring
 - [ ] Vacuum Gauge Types Explained
+- [ ] Pressure Transmitter Calibration vs Ranging Explained
+- [ ] Pressure Sensor Types Explained (Strain Gauge, Capacitive, Piezoresistive)
 
 ## Flow (flow-measurement-guides)
 - [ ] Venturi Tube vs Orifice Plate
 - [ ] Flow Meter Calibration Methods
+- [ ] Transit Time vs Doppler Ultrasonic Flow Meters
+- [ ] Pitot Tube and Averaging Pitot Flow Measurement Explained
 
 ## Level (level-measurement-guides)
-- [ ] Magnetostrictive Level Transmitter Working Principle
 - [ ] Level Measurement in Silos and Bulk Solids
+- [ ] 80 GHz vs 26 GHz Radar Level Transmitters
+- [ ] Radiometric Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Thermowell Wake Frequency Calculation Explained
 - [ ] RTD 2 Wire vs 3 Wire vs 4 Wire Connections
+- [ ] PT100 vs PT1000 RTD Sensors
+- [ ] NTC vs PTC Thermistors Explained
 
 ## Gas detection (gas-detection-guides)
-- [ ] Infrared Gas Detector Working Principle
 - [ ] Hydrogen Gas Detection in Industrial Plants
+- [ ] Photoionization Detectors (PID) for VOC Detection
+- [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
 
 ## Valves (industrial-valve-guides)
-- [ ] Pressure Reducing Valve Working Principle
 - [ ] Knife Gate Valve Applications Explained
+- [ ] Valve Flow Coefficient Cv Explained
+- [ ] Double Block and Bleed vs Double Isolation and Bleed Valves
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -71,3 +79,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   bubbler-level-measurement-explained, api-598-valve-testing-explained
 - 2026-12-06: pressure-transmitter-turndown-and-accuracy-explained, magnetic-flow-meter-grounding-and-installation,
   mineral-insulated-thermocouple-cable-explained, combustible-gas-detector-response-factors
+- 2026-12-07: magnetostrictive-level-transmitter-working-principle, pressure-reducing-valve-working-principle,
+  thermowell-wake-frequency-calculation-explained, infrared-gas-detector-working-principle

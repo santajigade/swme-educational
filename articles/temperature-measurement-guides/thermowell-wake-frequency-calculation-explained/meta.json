@@ -1,0 +1,38 @@
+{
+  "title": "Thermowell Wake Frequency Calculation Explained",
+  "keyword": "wake frequency",
+  "subtitle": "Why flow makes a thermowell vibrate, the Strouhal formula, the ASME PTC 19.3 TW frequency limits, three worked examples and what to change when a thermowell fails the check",
+  "meta_title": "Thermowell Wake Frequency Calculation Explained",
+  "meta_description": "Thermowell wake frequency calculation explained: vortex shedding, Strouhal formula, ASME PTC 19.3 TW limits, worked examples and fixes when a thermowell fails.",
+  "summary": "How vortex shedding loads a thermowell, how to calculate the shedding frequency, the ASME limits it must meet, and the design changes that fix a failing well.",
+  "card_title": "Thermowell Wake Frequency",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-07",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "Running a Wake Frequency Check",
+    "alt": "Infographic in four steps: collect process and thermowell data, calculate the shedding frequency with fs = St × V ÷ B, compare it with the installed natural frequency, then complete the stress and pressure checks",
+    "steps": [
+      [
+        "Collect the data",
+        "Velocity, density, viscosity, pressure, temperature, material and the well's length, root, tip and bore."
+      ],
+      [
+        "Shedding frequency",
+        "fs = St × V ÷ B, with St = 0.22 as a conservative value."
+      ],
+      [
+        "Frequency limit",
+        "Compare fs and 2fs with the installed natural frequency fnc."
+      ],
+      [
+        "Stress and pressure",
+        "Dynamic stress, static stress and pressure rating must also pass."
+      ]
+    ]
+  },
+  "slug": "thermowell-wake-frequency-calculation-explained"
+}

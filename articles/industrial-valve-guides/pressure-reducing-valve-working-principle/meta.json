@@ -1,0 +1,38 @@
+{
+  "title": "Pressure Reducing Valve Working Principle",
+  "keyword": "pressure reducing valve",
+  "subtitle": "How direct acting and pilot operated reducing valves balance spring force against downstream pressure, why droop happens, reduction ratio limits, how to lay out a steam reducing station and how to fix hunting, creep and low outlet pressure",
+  "meta_title": "Pressure Reducing Valve Working Principle Explained",
+  "meta_description": "How a pressure reducing valve works: direct acting vs pilot operated, droop, the 10:1 ratio limit, critical pressure drop, station layout, sizing and faults.",
+  "summary": "The force balance inside a reducing valve, how much droop to expect, when to use two valves in series, and the installation details that keep outlet pressure steady.",
+  "card_title": "Pressure Reducing Valves",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-07",
+  "status": "published",
+  "sort_order": 14,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "Four Parts of a Steam Reducing Station",
+    "alt": "Infographic with four parts of a steam pressure reducing station: separator and trap upstream, strainer before the valve, the reducing valve with its sensing line downstream, and a safety valve sized for full flow",
+    "steps": [
+      [
+        "Separator and trap",
+        "Spirax Sarco fits a line size separator before every reducing station to drain wet steam."
+      ],
+      [
+        "Strainer",
+        "Fit it on its side, just before the valve, to keep dirt off the seat."
+      ],
+      [
+        "Reducing valve",
+        "Sized on flow and pressure drop, not line size. Sensing line on a straight run downstream."
+      ],
+      [
+        "Safety valve",
+        "Needed when downstream equipment cannot take full inlet pressure. Sized for the valve's full open flow."
+      ]
+    ]
+  },
+  "slug": "pressure-reducing-valve-working-principle"
+}

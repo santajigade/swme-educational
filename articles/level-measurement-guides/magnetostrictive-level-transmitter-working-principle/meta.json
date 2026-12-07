@@ -1,0 +1,44 @@
+{
+  "title": "Magnetostrictive Level Transmitter Working Principle",
+  "keyword": "magnetostrictive level transmitter",
+  "subtitle": "How a current pulse, a magnetic float and a torsional wave give level to the millimetre, how two floats measure interface, a worked timing example, published specifications and the faults that cause bad readings",
+  "meta_title": "Magnetostrictive Level Transmitter Working Principle",
+  "meta_description": "How a magnetostrictive level transmitter works: Wiedemann effect, time of flight, interface floats, a timing example, specs, dead zones and troubleshooting.",
+  "summary": "The physics behind magnetostrictive level measurement, how to read the timing, what the floats need for interface, and the faults that show up in the field.",
+  "card_title": "Magnetostrictive Level Transmitters",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-07",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "What a Two Float Probe Measures",
+    "alt": "Infographic of a two float magnetostrictive probe from head to tank bottom: a dead zone of about 76 mm under the head, the product float giving total level, the interface float giving the oil and water boundary, and an inactive zone at the bottom handled with an offset",
+    "top_label": "Head",
+    "bottom_label": "Tank bottom",
+    "levels": [
+      [
+        "Dead zone under the head",
+        "About 76 mm (3 in) where no reading is possible.",
+        0.94
+      ],
+      [
+        "Product float: total level",
+        "Float lighter than the top liquid rides on the surface.",
+        0.68
+      ],
+      [
+        "Interface float",
+        "Sinks in oil, floats on water. About 0.92 SG for oil over water.",
+        0.38
+      ],
+      [
+        "Inactive zone at the bottom",
+        "Not measurable. Handled with a level offset.",
+        0.06
+      ]
+    ]
+  },
+  "slug": "magnetostrictive-level-transmitter-working-principle"
+}
