@@ -1,0 +1,38 @@
+{
+  "title": "2 Wire vs 4 Wire Pressure Transmitter Wiring",
+  "keyword": "2 wire transmitter",
+  "subtitle": "How a loop powered 2 wire transmitter shares one pair for power and signal, how 3 wire and 4 wire devices differ, how to check the loop voltage budget, and what the NAMUR NE 43 fault currents mean",
+  "meta_title": "2 Wire vs 4 Wire Pressure Transmitter Wiring Explained",
+  "meta_description": "2 wire vs 4 wire transmitter wiring: loop power, the 4 mA power budget, loop resistance and supply voltage, 3 wire devices, isolation and NE 43 fault currents.",
+  "summary": "One pair or two: how loop powered and separately powered transmitters are wired, how to check the loop voltage budget, and when each one makes sense.",
+  "card_title": "2 Wire vs 4 Wire Wiring",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-08",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "grid",
+    "title": "Four Checks on a 2 Wire Loop",
+    "alt": "Infographic with four checks on a 2 wire transmitter loop: supply voltage, total loop resistance, the power budget under 4 mA, and the NAMUR NE 43 fault currents",
+    "steps": [
+      [
+        "Supply",
+        "A 24 V DC supply is the usual starting point for a 4 to 20 mA loop."
+      ],
+      [
+        "Loop resistance",
+        "Rmax = (supply voltage minus transmitter minimum) / 0.020 A. With 24 V and 12 V, that is 600 Ω."
+      ],
+      [
+        "Power budget",
+        "The transmitter has to run on less than 4 mA, because 4 mA is the bottom of the signal."
+      ],
+      [
+        "Fault currents",
+        "NE 43 keeps measurement between 3.8 and 20.5 mA, so currents outside that band mean a fault."
+      ]
+    ]
+  },
+  "slug": "2-wire-vs-4-wire-pressure-transmitter-wiring"
+}

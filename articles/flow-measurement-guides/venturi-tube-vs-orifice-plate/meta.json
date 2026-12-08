@@ -1,0 +1,40 @@
+{
+  "title": "Venturi Tube vs Orifice Plate",
+  "keyword": "venturi tube",
+  "subtitle": "How the two most common differential pressure primary elements compare on discharge coefficient, permanent pressure loss, accuracy, straight pipe needs, dirty fluids and cost, with a worked pressure loss example",
+  "meta_title": "Venturi Tube vs Orifice Plate: Which Flow Element?",
+  "meta_description": "Venturi tube vs orifice plate: discharge coefficient, permanent pressure loss, accuracy, straight run, ISO 5167 limits, dirty fluids and cost compared.",
+  "summary": "Same equation, very different pressure loss: how a venturi tube and an orifice plate compare on accuracy, installation, dirty fluids and cost.",
+  "card_title": "Venturi vs Orifice Plate",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-08",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Venturi Tube vs Orifice Plate",
+    "alt": "Infographic comparing a venturi tube and an orifice plate on discharge coefficient, permanent pressure loss, upstream straight pipe and relative cost",
+    "columns": [
+      [
+        "Venturi tube",
+        [
+          "Discharge coefficient about 0.975 to 0.995",
+          "Permanent loss 5 to 12% of the differential (ABB)",
+          "5 to 20 diameters of straight pipe upstream",
+          "Medium cost, longer than a plate"
+        ]
+      ],
+      [
+        "Orifice plate",
+        [
+          "Discharge coefficient about 0.6",
+          "Permanent loss 40 to 95% of the differential (ABB)",
+          "10 to 30 diameters of straight pipe upstream",
+          "Low cost, easy to change the bore"
+        ]
+      ]
+    ]
+  },
+  "slug": "venturi-tube-vs-orifice-plate"
+}

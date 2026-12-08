@@ -1,0 +1,38 @@
+{
+  "title": "Level Measurement in Silos and Bulk Solids",
+  "keyword": "silo level measurement",
+  "subtitle": "Why bulk solids are harder to measure than liquids, how 80 GHz radar, guided wave radar, ultrasonic, weighing and point level switches compare, where to mount them and what accuracy to expect",
+  "meta_title": "Silo Level Measurement for Bulk Solids Explained",
+  "meta_description": "Silo level measurement for bulk solids: angle of repose, dust, low dielectric, 80 GHz radar vs guided wave radar vs ultrasonic, load cells, switches, mounting.",
+  "summary": "Sloping surfaces, dust, low dielectric constants and heavy pull forces: how to choose and mount level devices in silos holding powders, pellets and grain.",
+  "card_title": "Silo Level Measurement",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-08",
+  "status": "published",
+  "sort_order": 16,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "flow",
+    "title": "Choosing a Silo Level Device",
+    "alt": "Infographic showing four steps to choose a silo level device: know the material, look at the silo, check dust and condensation, then pick and mount the device",
+    "steps": [
+      [
+        "Material",
+        "Grain size and dielectric constant. Many solids are below 2."
+      ],
+      [
+        "Silo",
+        "Height, diameter, fill point and outlet. Tall narrow silos need a narrow beam."
+      ],
+      [
+        "Conditions",
+        "Dust during filling, condensation on the roof, build up on the sensor."
+      ],
+      [
+        "Device",
+        "Radar, guided wave radar or switches, mounted away from the fill stream."
+      ]
+    ]
+  },
+  "slug": "level-measurement-in-silos-and-bulk-solids"
+}

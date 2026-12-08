@@ -7,19 +7,16 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] 2 Wire vs 4 Wire Pressure Transmitter Wiring
 - [ ] Vacuum Gauge Types Explained
 - [ ] Pressure Transmitter Calibration vs Ranging Explained
 - [ ] Pressure Sensor Types Explained (Strain Gauge, Capacitive, Piezoresistive)
 
 ## Flow (flow-measurement-guides)
-- [ ] Venturi Tube vs Orifice Plate
 - [ ] Flow Meter Calibration Methods
 - [ ] Transit Time vs Doppler Ultrasonic Flow Meters
 - [ ] Pitot Tube and Averaging Pitot Flow Measurement Explained
 
 ## Level (level-measurement-guides)
-- [ ] Level Measurement in Silos and Bulk Solids
 - [ ] 80 GHz vs 26 GHz Radar Level Transmitters
 - [ ] Radiometric Level Measurement Explained
 
@@ -34,7 +31,6 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
 
 ## Valves (industrial-valve-guides)
-- [ ] Knife Gate Valve Applications Explained
 - [ ] Valve Flow Coefficient Cv Explained
 - [ ] Double Block and Bleed vs Double Isolation and Bleed Valves
 
@@ -81,3 +77,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   mineral-insulated-thermocouple-cable-explained, combustible-gas-detector-response-factors
 - 2026-12-07: magnetostrictive-level-transmitter-working-principle, pressure-reducing-valve-working-principle,
   thermowell-wake-frequency-calculation-explained, infrared-gas-detector-working-principle
+- 2026-12-08: 2-wire-vs-4-wire-pressure-transmitter-wiring, venturi-tube-vs-orifice-plate,
+  level-measurement-in-silos-and-bulk-solids, knife-gate-valve-applications-explained

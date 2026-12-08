@@ -1,0 +1,44 @@
+{
+  "title": "Knife Gate Valve Applications Explained",
+  "keyword": "knife gate valve",
+  "subtitle": "Where knife gate valves work best, from slurry and pulp stock to dry powders, how unidirectional and bidirectional designs seal, which seats and pressure ratings to expect, what MSS SP81 covers and how to install them",
+  "meta_title": "Knife Gate Valve Applications Explained",
+  "meta_description": "Knife gate valve applications: slurry, pulp, wastewater, ash and powders. Unidirectional vs bidirectional, seats, pressure ratings, MSS SP81 and installation.",
+  "summary": "A thin, sharp gate that cuts through slurry and pulp: where knife gate valves fit, how they seal, which seats and ratings to choose and how to install them.",
+  "card_title": "Knife Gate Valves",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-08",
+  "status": "published",
+  "sort_order": 15,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "Knife Gate Valve Pressure Ratings",
+    "alt": "Infographic ranking knife gate valve pressure ratings from a 90 psi bidirectional wafer valve, through 150 psi conventional valves, to Class 150 at 285 psi and Class 300 at 740 psi",
+    "top_label": "Higher",
+    "bottom_label": "Lower",
+    "levels": [
+      [
+        "Class 300",
+        "Up to 740 psi, high performance carbon steel (DeZURIK).",
+        0.92
+      ],
+      [
+        "Class 150",
+        "Up to 285 psi, high performance carbon steel (DeZURIK).",
+        0.66
+      ],
+      [
+        "150 psi CWP",
+        "Conventional knife gate valves (DeZURIK).",
+        0.38
+      ],
+      [
+        "90 psi",
+        "Bray Series 765 bidirectional wafer valve, 6.2 bar.",
+        0.1
+      ]
+    ]
+  },
+  "slug": "knife-gate-valve-applications-explained"
+}
