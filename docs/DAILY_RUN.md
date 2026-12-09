@@ -4,6 +4,11 @@ Santaji authorised on 15 November 2026 that 4 guides are written and published e
 morning without his approval. Work unattended. Quality first: publish fewer rather than
 publish something wrong.
 
+**Santaji, 9 December 2026:** the content quality rules in docs/ARTICLE-TEMPLATE.md apply from
+10 December 2026. They override any older wording in the scheduled task prompt: guides are
+1,000 to 1,300 words (not 1,625), there is no fixed template, and takeaways, TOC, infographic,
+Did you know and FAQ are optional (FAQ only for real follow up questions).
+
 ## Setup
 1. Clone this repo, set git user "SWME Educational" and email santajigade@users.noreply.github.com.
 2. `pip install --break-system-packages requests beautifulsoup4 pillow` if missing.
