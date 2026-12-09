@@ -7,12 +7,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Vacuum Gauge Types Explained
 - [ ] Pressure Transmitter Calibration vs Ranging Explained
 - [ ] Pressure Sensor Types Explained (Strain Gauge, Capacitive, Piezoresistive)
 
 ## Flow (flow-measurement-guides)
-- [ ] Flow Meter Calibration Methods
 - [ ] Transit Time vs Doppler Ultrasonic Flow Meters
 - [ ] Pitot Tube and Averaging Pitot Flow Measurement Explained
 
@@ -21,12 +19,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Radiometric Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
-- [ ] RTD 2 Wire vs 3 Wire vs 4 Wire Connections
 - [ ] PT100 vs PT1000 RTD Sensors
 - [ ] NTC vs PTC Thermistors Explained
 
 ## Gas detection (gas-detection-guides)
-- [ ] Hydrogen Gas Detection in Industrial Plants
 - [ ] Photoionization Detectors (PID) for VOC Detection
 - [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
 
@@ -79,3 +75,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   thermowell-wake-frequency-calculation-explained, infrared-gas-detector-working-principle
 - 2026-12-08: 2-wire-vs-4-wire-pressure-transmitter-wiring, venturi-tube-vs-orifice-plate,
   level-measurement-in-silos-and-bulk-solids, knife-gate-valve-applications-explained
+- 2026-12-09: vacuum-gauge-types-explained, flow-meter-calibration-methods,
+  rtd-2-wire-vs-3-wire-vs-4-wire-connections, hydrogen-gas-detection-in-industrial-plants

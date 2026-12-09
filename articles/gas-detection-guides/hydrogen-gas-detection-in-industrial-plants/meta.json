@@ -1,0 +1,49 @@
+{
+  "title": "Hydrogen Gas Detection in Industrial Plants",
+  "keyword": "hydrogen gas detection",
+  "subtitle": "Where hydrogen leaks come from, why it behaves differently from hydrocarbon gases, which sensor technologies can see it, and how to set alarm levels, response times and detector positions",
+  "meta_title": "Hydrogen Gas Detection in Industrial Plants",
+  "meta_description": "Hydrogen gas detection: flammable range, sensor types (catalytic, thermal conductivity, electrochemical, MOS), alarm levels, placement and battery rooms.",
+  "summary": "Hydrogen is light, invisible when burning and flammable from 4 to 75%. How to choose a sensor, set alarm levels and place detectors in a plant.",
+  "card_title": "Hydrogen Gas Detection",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-09",
+  "status": "published",
+  "sort_order": 16,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "levels",
+    "title": "Hydrogen Risk Levels in Air (NREL)",
+    "alt": "Infographic of hydrogen risk levels from NREL: trace 0.1 vol%, low 0.4 vol% or 10% of the LFL, medium 1 vol% or 25% of the LFL, elevated 4 vol% at the LFL, and high above 8 vol%",
+    "top_label": "Highest risk",
+    "bottom_label": "Lowest risk",
+    "levels": [
+      [
+        "High",
+        "Above 8.0 vol%, more than 200% of the LFL.",
+        0.95
+      ],
+      [
+        "Elevated",
+        "4.0 vol%, the lower flammable limit itself.",
+        0.75
+      ],
+      [
+        "Medium",
+        "1.0 vol%, 25% of the LFL. Also a usual alarm setting.",
+        0.5
+      ],
+      [
+        "Low",
+        "0.4 vol%, 10% of the LFL. A usual alarm setting.",
+        0.3
+      ],
+      [
+        "Trace",
+        "0.1 vol%, 2.5% of the LFL.",
+        0.1
+      ]
+    ]
+  },
+  "slug": "hydrogen-gas-detection-in-industrial-plants"
+}

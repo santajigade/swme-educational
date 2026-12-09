@@ -1,0 +1,40 @@
+{
+  "title": "Vacuum Gauge Types Explained",
+  "keyword": "vacuum gauge",
+  "subtitle": "Bourdon, capacitance diaphragm, Pirani, hot cathode and cold cathode gauges compared on measuring range, gas dependence and accuracy, with a range chart and a selection checklist",
+  "meta_title": "Vacuum Gauge Types Explained: Ranges and Selection",
+  "meta_description": "Vacuum gauge types compared: Bourdon, capacitance manometer, Pirani, hot and cold cathode ionization gauges, their ranges, gas sensitivity and accuracy.",
+  "summary": "Which vacuum gauge reads which part of the vacuum range, why indirect gauges depend on the gas, and how to combine gauges across 15 decades.",
+  "card_title": "Vacuum Gauge Types",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-09",
+  "status": "published",
+  "sort_order": 16,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "compare",
+    "title": "Direct vs Indirect Vacuum Gauges",
+    "alt": "Infographic comparing direct vacuum gauges, which read force on a surface and do not depend on the gas, with indirect gauges, which read a gas property and need gas specific calibration",
+    "columns": [
+      [
+        "Direct gauges",
+        [
+          "Read the force of the gas on a surface",
+          "Bourdon tube, capsule, capacitance diaphragm",
+          "Same reading for any gas",
+          "Down to about 10⁻⁵ mbar (capacitance)"
+        ]
+      ],
+      [
+        "Indirect gauges",
+        [
+          "Read heat loss or ionization of the gas",
+          "Pirani, hot cathode, cold cathode",
+          "Reading depends on the gas species",
+          "Down to about 10⁻¹² Torr (cold cathode)"
+        ]
+      ]
+    ]
+  },
+  "slug": "vacuum-gauge-types-explained"
+}

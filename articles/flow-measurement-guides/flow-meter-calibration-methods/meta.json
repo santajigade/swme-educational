@@ -1,0 +1,38 @@
+{
+  "title": "Flow Meter Calibration Methods",
+  "keyword": "flow meter calibration",
+  "subtitle": "Gravimetric, volumetric, prover, master meter, in situ and dry verification methods compared, with the uncertainty figures, test points and corrections a calibration lab works to",
+  "meta_title": "Flow Meter Calibration Methods Explained",
+  "meta_description": "Flow meter calibration methods: gravimetric, volumetric tank, pipe prover, master meter, in situ and dry verification, with test points and uncertainty.",
+  "summary": "How flow meters are calibrated on gravimetric rigs, provers and master meters, what uncertainty each gives and which test points and corrections a lab uses.",
+  "card_title": "Flow Meter Calibration",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-09",
+  "status": "published",
+  "sort_order": 16,
+  "thumbnail": "thumbnail.webp",
+  "infographic": {
+    "layout": "steps",
+    "title": "How a Flow Meter Calibration Runs",
+    "alt": "Infographic in four steps: choose a reference standard, set the flow points, run repeat measurements at each point, then correct the reference and report the meter error",
+    "steps": [
+      [
+        "Choose the standard",
+        "Ideally 10 times better than the meter. A factor of 3 is often all that is possible."
+      ],
+      [
+        "Set the flow points",
+        "NIST normally uses 10, 30, 50, 75 and 100% of full scale."
+      ],
+      [
+        "Repeat each point",
+        "NIST takes five readings per point on two occasions, typically within 48 hours."
+      ],
+      [
+        "Correct and report",
+        "Correct the reference for buoyancy and temperature, then report the meter error."
+      ]
+    ]
+  },
+  "slug": "flow-meter-calibration-methods"
+}
