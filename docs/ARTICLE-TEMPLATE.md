@@ -1,41 +1,64 @@
-# SWME Educational: approved article template
+# SWME Educational: article rules
 
-Approved on 15 November 2026 (sample: what-is-a-pressure-transmitter).
+Originally approved on 15 November 2026 (sample: what-is-a-pressure-transmitter).
+On 9 December 2026 Santaji replaced the fixed template with the content quality rules
+below. They apply to every article from 10 December 2026. There is no fixed section
+set or section order any more: the components further down are a toolbox, not a checklist.
+
+## Content quality rules (Santaji, 9 December 2026)
+1. **Rotate structure.** Never use one fixed template. Before writing, run
+   `python tools/recent_headings.py 6` to see the H2 headings and block order of the last 6
+   published guides, then pick a different shape for each new guide: explainer, deep analysis,
+   Q and A, timeline, comparison, data led, or a story that ends on what to do.
+   No two guides in one run share the same section order.
+2. **Vary every time:** number of H2 sections (2 to 6), heading style (statements, questions,
+   names), intro length, where the table sits (not always first), and how the guide ends
+   (advice, decision table, FAQ, outlook or checklist, rotating).
+3. **FAQ only when readers have real follow up questions the body does not answer.**
+   Most guides have none.
+4. **No thin content.** Every guide adds original value: practical steps, our own analysis,
+   worked examples, a chart or table from real data. Never just restate a source.
+5. **Length 1,000 to 1,300 words** (replaces 1,000 to 1,625), filled with facts from sources
+   read in the run. Never pad or repeat.
+6. Every fact, number and quote comes from a source opened in the run. Nothing invented.
+7. **Publish fewer rather than weaker.** If good topics are short on a day, skip.
+8. No em dash or en dash characters.
+
+## Still required in every guide
+* Focus keyword in at least one H2 to H4 and used naturally (publish.py checks the count).
+* At least 10 links. Each link sits in the section it supports and its sentence says why the
+  reader would click. No paragraphs made only of links. Never write "Instrumentation Blog" in
+  visible text; describe the topic. External links favour instrumentationblog.in,
+  zentacalculator.com and zentaengineering.com, then official sites.
+* Intro links to the matching SWME product page.
+* At least one visual that carries real information: a technically correct SVG diagram or
+  chart, rendered and checked visually, or a table built from sourced data.
+* No em or en dashes and no hyphenated words in visible text (also inside SVG text).
+* Plain, professional tone for plant engineers and buyers, humanised with the
+  humanize-writing skill.
+
+## Toolbox (use only what fits the chosen shape)
+Rendered by tools/build_article.py. None of these is mandatory; vary which appear and where.
+* `takeaways` box, `toc` ("In this guide"): useful on long reference shapes, skip on short
+  or story shapes.
+* `rows` info rows (never <ul>/<li>, the site adds tick icons to list items).
+* `{{infographic}}` animated GIF from meta.json (layouts: steps, grid, flow, compare, levels).
+  Optional; when used, pick a layout that differs from the other guides in its category and
+  from the other guides of the day. Leave `infographic` out of META when not used.
+* `dyk` "Did you know?" box, `table`, `twocol` comparison boxes, `checklist` (numbered),
+  `mistakes` (orange rows), `faq` (only under rule 3), `svg()` / `svg_chain()` diagrams,
+  one embedded zentacalculator.com calculator when it matches the topic 100%.
+* All text at normal article font size (no `small`).
 
 ## Added automatically by the publisher
 1. No featured image on the article page (title shows in the site banner). Card images on listings stay.
 2. Byline row: Written by SWME Technical Staff, reading time, Published on date.
 3. Share bar: LinkedIn, Facebook, X, WhatsApp, Email.
-4. Animated GIF infographic at `{{infographic}}` (steps from meta.json).
+4. Animated GIF infographic at `{{infographic}}` when the guide uses one.
 5. Site banner "Need help selecting the right product?" appears below every page,
-   so articles have no closing CTA paragraph.
-
-## Article body (article.html)
-* Key takeaways box (category light tint, left border in category colour).
-* Short intro, product link to the matching SWME product page.
-* "In this guide" table of contents with jump links.
-* Full width info rows as <div> blocks, never <ul>/<li> (the site adds tick icons to list items): light tint, coloured left border, bold label, for
-  "At a glance" figures, concept definitions and common mistakes (orange).
-* `{{infographic}}` inside the "How it works" section.
-* At least one "Did you know?" box (light yellow, bulb icon).
-* Tables: light category tint header, soft striped rows, light borders.
-* Two column comparison boxes with light colour backgrounds (e.g. blue / green).
-* Numbered selection checklist.
-* FAQ: 3 short questions in a light box, first open, others closed.
-* All text at normal article font size (no `small`).
-
-## Writing rules
-* No em or en dashes, no hyphenated words in visible text.
-* At least 10 links. External links favour instrumentationblog.in,
-  zentacalculator.com and zentaengineering.com, then official sites.
-* Each link sits in the section it supports and its sentence says why the reader would click.
-  No paragraphs made only of links. Never write "Instrumentation Blog" in visible text; describe the topic.
-* Optional: one embedded zentacalculator.com calculator (iframe) when it matches the topic 100%, with a text link below it.
-* Focus keyword in at least one H2 to H4 and used naturally throughout.
-* Plain, professional whitepaper tone with "For example," and "In addition,".
-* About 1,000 to 1,625 words (raised 1.25x by Santaji on 25 November 2026, applies from 26 November 2026), concise and scannable.
+   so guides have no closing CTA paragraph.
 
 ## meta.json
 title, slug, keyword, subtitle, meta_title (max 60), meta_description (max 160),
 summary, card_title, author, published (YYYY-MM-DD), status, sort_order,
-thumbnail, infographic {title, alt, steps: [[label, text], ...]}.
+thumbnail, and optionally infographic {layout, title, alt, steps / columns / levels}.

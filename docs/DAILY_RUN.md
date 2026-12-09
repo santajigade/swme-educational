@@ -19,19 +19,34 @@ publish something wrong.
    search demand, checked with WebSearch.
 2. **Research** each topic with WebSearch and WebFetch. Every number, standard and rule must
    come from a reliable source you read. Never invent figures.
-3. **Write** tools/content/<slug>.py for each topic, following the approved template:
+3. **Write** tools/content/<slug>.py for each topic, following docs/ARTICLE-TEMPLATE.md
+   (content quality rules from Santaji, 9 December 2026; they replace the old fixed template):
+   * First run `python tools/recent_headings.py 6` and choose a shape for each guide
+     (explainer, deep analysis, Q and A, timeline, comparison, data led, or a story that ends on
+     what to do) that differs from those 6 guides and from the other guides of the day. No two
+     guides in one run share the same section order. Vary the number of H2 sections (2 to 6),
+     heading style (statements, questions, names), intro length, where the table sits (not always
+     first) and the ending (advice, decision table, FAQ, outlook or checklist, rotating).
    * META: category, title, keyword, subtitle, meta_title (max 60), meta_description (max 160),
      summary, card_title, author "SWME Technical Staff", published = today (IST, YYYY-MM-DD),
-     status "published", sort_order (next number in that category), thumbnail, infographic.
-   * Infographic: pick a layout that differs from the other guides in the same category
-     (steps, grid, flow, compare or levels) and from the other 3 guides of the day.
-   * BODY: takeaways, intro (bold keyword, SWME product link), toc, sections with
-     INFOGRAPHIC, at least one SVG diagram (svg() or svg_chain()) that is technically correct,
-     rows or table, dyk (Did you know), twocol or checklist, mistakes, faq (3 questions).
-   * 1,000 to 1,625 words (Santaji, 25 November 2026: 1.25x longer from 26 November 2026; add depth from sources, never padding), 10 or more links (SWME product pages, existing guides and blog posts,
-     then instrumentationblog.in, zentacalculator.com, zentaengineering.com from docs/LINKS.md),
-     keyword in an H2, plain professional tone, no em or en dashes and no hyphenated words in
-     visible text (also inside SVG text), use "&amp;" for "&".
+     status "published", sort_order (next number in that category), thumbnail, and an
+     infographic only if the guide uses one.
+   * Infographic (optional): when used, pick a layout that differs from the other guides in the
+     same category (steps, grid, flow, compare or levels) and from the other guides of the day.
+   * BODY: intro (bold keyword, SWME product link) and the sections of the chosen shape, built
+     from the toolbox in docs/ARTICLE-TEMPLATE.md. Takeaways, TOC, Did you know, checklist,
+     mistakes and twocol are optional and should vary. FAQ only when readers have real follow up
+     questions the body does not answer; most guides have none. At least one visual that carries
+     real information: a technically correct SVG diagram or chart, or a table from sourced data.
+   * No thin content: every guide adds original value (practical steps, our own analysis, worked
+     examples, a chart or table from real data), never just a restated source.
+   * 1,000 to 1,300 words (Santaji, 9 December 2026; replaces 1,000 to 1,625), all from sources
+     read in this run, never padding or repetition. 10 or more links (SWME product pages, existing
+     guides and blog posts, then instrumentationblog.in, zentacalculator.com, zentaengineering.com
+     from docs/LINKS.md), keyword in an H2, plain professional tone, no em or en dashes and no
+     hyphenated words in visible text (also inside SVG text), use "&amp;" for "&".
+   * Publish fewer rather than weaker: if a topic cannot reach 1,000 words of real, sourced
+     content, skip it (or take the next topic in that category).
    * **Link wording** (Santaji's instruction, 21 November 2026): no paragraph that only lists links.
      Put each link in the section it supports, in a sentence that says what the reader gets from it
      in the article's own terms. Calculator links say what you work out with them (for example
@@ -55,7 +70,7 @@ publish something wrong.
      after drafting each guide, invoke the Skill tool with `humanize-writing:humanize-writing` and run
      every piece of visible prose through it (intro, paragraphs, rows, table cells, Did you know,
      checklist, mistakes, FAQ, infographic text). Keep every fact, number, source attribution, link,
-     focus keyword and template component unchanged, and keep all writing rules above (no em or en
+     focus keyword and the chosen structure unchanged, and keep all writing rules above (no em or en
      dashes, no hyphenated words, keyword count). Then rebuild and validate again in step 4.
 4. **Build and check**
    * `python tools/build_article.py <slug> ...`
@@ -66,6 +81,8 @@ publish something wrong.
      and at every new thumbnail.webp.
    * Check that the slug is not used on swme.ae: WebFetch https://swme.ae/<slug> must not
      return a real page. If it exists, change the slug.
+     If swme.ae cannot be fetched from the session, search for the slug instead, and after
+     publishing confirm the job log says "create article" (not "update") for each new guide.
 5. **Publish**: tick the topics in docs/TOPIC-QUEUE.md (move them to "Published" with today's
    date), commit everything (end the message with the attribution lines), `git pull --rebase`,
    `git push origin main`. The push starts the GitHub Actions workflow "Publish to swme.ae
