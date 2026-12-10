@@ -15,19 +15,15 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Pitot Tube and Averaging Pitot Flow Measurement Explained
 
 ## Level (level-measurement-guides)
-- [ ] 80 GHz vs 26 GHz Radar Level Transmitters
 - [ ] Radiometric Level Measurement Explained
 
 ## Temperature (temperature-measurement-guides)
-- [ ] PT100 vs PT1000 RTD Sensors
 - [ ] NTC vs PTC Thermistors Explained
 
 ## Gas detection (gas-detection-guides)
-- [ ] Photoionization Detectors (PID) for VOC Detection
 - [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
 
 ## Valves (industrial-valve-guides)
-- [ ] Valve Flow Coefficient Cv Explained
 - [ ] Double Block and Bleed vs Double Isolation and Bleed Valves
 
 ## Published
@@ -77,3 +73,5 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   level-measurement-in-silos-and-bulk-solids, knife-gate-valve-applications-explained
 - 2026-12-09: vacuum-gauge-types-explained, flow-meter-calibration-methods,
   rtd-2-wire-vs-3-wire-vs-4-wire-connections, hydrogen-gas-detection-in-industrial-plants
+- 2026-12-10: 80-ghz-vs-26-ghz-radar-level-transmitters, valve-flow-coefficient-cv-explained,
+  pt100-vs-pt1000-rtd-sensors, photoionization-detectors-for-voc-detection

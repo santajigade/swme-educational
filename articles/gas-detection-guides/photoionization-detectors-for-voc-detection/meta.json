@@ -1,0 +1,15 @@
+{
+  "title": "Photoionization Detectors (PID) for VOC Detection",
+  "keyword": "photoionization detector",
+  "subtitle": "How a PID lamp ionizes VOCs, which lamp to choose, which gases a 10.6 eV lamp cannot see, how to apply correction factors to single gases and mixtures, and what upsets the reading",
+  "meta_title": "Photoionization Detectors (PID) for VOCs",
+  "meta_description": "How a photoionization detector measures VOCs: lamp energies, ionization energies, correction factors with worked examples, mixtures, humidity and lamp care.",
+  "summary": "How a PID measures VOCs in ppm, which compounds a 10.6 eV lamp misses, and how to turn an isobutylene reading into a real concentration.",
+  "card_title": "PID for VOC Detection",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-10",
+  "status": "published",
+  "sort_order": 17,
+  "thumbnail": "thumbnail.webp",
+  "slug": "photoionization-detectors-for-voc-detection"
+}
