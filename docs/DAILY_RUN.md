@@ -9,6 +9,18 @@ publish something wrong.
 1,000 to 1,300 words (not 1,625), there is no fixed template, and takeaways, TOC, infographic,
 Did you know and FAQ are optional (FAQ only for real follow up questions).
 
+**Santaji, 11 December 2026 (applies from 12 December 2026, overrides the 9 December wording where
+they differ):**
+* Every guide starts with a `takeaways` box (3 to 5 points) and ends with a `faq` (3 to 5 real questions
+  the body does not already answer). Both are mandatory.
+* No big paragraphs. A paragraph is at most 3 sentences and about 60 words. Break long sections into
+  short H3 subsections, `rows`, tables or lists instead of one dense block.
+* Short sections: 4 to 7 H2 sections, each about 200 words or less, with H3 subsections where a section
+  has more than one point.
+* Rotation still applies to everything between the takeaways and the FAQ (shape, heading style, table
+  position, the block before the FAQ).
+* Run `python tools/check_style.py <slug> ...` before building the final version; it must print OK.
+
 ## Setup
 1. Clone this repo, set git user "SWME Educational" and email santajigade@users.noreply.github.com.
 2. `pip install --break-system-packages requests beautifulsoup4 pillow` if missing.
@@ -29,7 +41,7 @@ Did you know and FAQ are optional (FAQ only for real follow up questions).
    * First run `python tools/recent_headings.py 6` and choose a shape for each guide
      (explainer, deep analysis, Q and A, timeline, comparison, data led, or a story that ends on
      what to do) that differs from those 6 guides and from the other guides of the day. No two
-     guides in one run share the same section order. Vary the number of H2 sections (2 to 6),
+     guides in one run share the same section order. Vary the number of H2 sections (4 to 7, see the 11 December rule),
      heading style (statements, questions, names), intro length, where the table sits (not always
      first) and the ending (advice, decision table, FAQ, outlook or checklist, rotating).
    * META: category, title, keyword, subtitle, meta_title (max 60), meta_description (max 160),
@@ -39,9 +51,8 @@ Did you know and FAQ are optional (FAQ only for real follow up questions).
    * Infographic (optional): when used, pick a layout that differs from the other guides in the
      same category (steps, grid, flow, compare or levels) and from the other guides of the day.
    * BODY: intro (bold keyword, SWME product link) and the sections of the chosen shape, built
-     from the toolbox in docs/ARTICLE-TEMPLATE.md. Takeaways, TOC, Did you know, checklist,
-     mistakes and twocol are optional and should vary. FAQ only when readers have real follow up
-     questions the body does not answer; most guides have none. At least one visual that carries
+     from the toolbox in docs/ARTICLE-TEMPLATE.md. Takeaways and FAQ are mandatory (11 December rule); TOC, Did you know, checklist,
+     mistakes and twocol are optional and should vary. At least one visual that carries
      real information: a technically correct SVG diagram or chart, or a table from sourced data.
    * No thin content: every guide adds original value (practical steps, our own analysis, worked
      examples, a chart or table from real data), never just a restated source.

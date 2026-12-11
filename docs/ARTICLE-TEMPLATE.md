@@ -5,6 +5,19 @@ On 9 December 2026 Santaji replaced the fixed template with the content quality 
 below. They apply to every article from 10 December 2026. There is no fixed section
 set or section order any more: the components further down are a toolbox, not a checklist.
 
+## Update from Santaji, 11 December 2026
+**Santaji, 11 December 2026 (applies from 12 December 2026, overrides the 9 December wording where
+they differ):**
+* Every guide starts with a `takeaways` box (3 to 5 points) and ends with a `faq` (3 to 5 real questions
+  the body does not already answer). Both are mandatory.
+* No big paragraphs. A paragraph is at most 3 sentences and about 60 words. Break long sections into
+  short H3 subsections, `rows`, tables or lists instead of one dense block.
+* Short sections: 4 to 7 H2 sections, each about 200 words or less, with H3 subsections where a section
+  has more than one point.
+* Rotation still applies to everything between the takeaways and the FAQ (shape, heading style, table
+  position, the block before the FAQ).
+* Run `python tools/check_style.py <slug> ...` before building the final version; it must print OK.
+
 ## Content quality rules (Santaji, 9 December 2026)
 1. **Rotate structure.** Never use one fixed template. Before writing, run
    `python tools/recent_headings.py 6` to see the H2 headings and block order of the last 6
