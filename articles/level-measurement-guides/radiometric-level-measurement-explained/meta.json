@@ -1,0 +1,15 @@
+{
+  "title": "Radiometric Level Measurement Explained: Gamma Sources, Detectors and Safety",
+  "keyword": "radiometric level measurement",
+  "subtitle": "How a gamma source and detector on the outside of a vessel infer level, Cs 137 against Co 60, scintillator and Geiger Mueller detectors, the errors to expect, radiography interference and the safety rules around the source",
+  "meta_title": "Radiometric Level Measurement Explained",
+  "meta_description": "How radiometric level measurement works: gamma sources, Cs 137 vs Co 60, detectors, point and continuous setups, accuracy limits, interference and safety.",
+  "summary": "Questions engineers ask before specifying a gamma level gauge: how it works, which isotope, which detector, how accurate it is, what disturbs it and what the safety rules require.",
+  "card_title": "Radiometric Level Measurement",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-11",
+  "status": "published",
+  "sort_order": 18,
+  "thumbnail": "thumbnail.webp",
+  "slug": "radiometric-level-measurement-explained"
+}

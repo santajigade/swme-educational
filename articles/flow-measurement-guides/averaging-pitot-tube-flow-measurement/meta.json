@@ -1,0 +1,15 @@
+{
+  "title": "Pitot Tube and Averaging Pitot Tube Flow Measurement Explained",
+  "keyword": "averaging pitot tube",
+  "subtitle": "How a pitot tube turns velocity into differential pressure, why an averaging pitot tube samples across the whole pipe, probe shapes and turndown, straight runs, mounting position and the installation errors that cost the most",
+  "meta_title": "Averaging Pitot Tube Flow Measurement Explained",
+  "meta_description": "How pitot and averaging pitot tube flow meters work, the velocity formula with a worked example, probe shapes, turndown, straight runs and installation errors.",
+  "summary": "The velocity formula, what an averaging probe adds, the turndown each probe shape gives, how to mount it for gas, liquid and steam, and the mistakes that spoil the reading.",
+  "card_title": "Averaging Pitot Tubes",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-11",
+  "status": "published",
+  "sort_order": 17,
+  "thumbnail": "thumbnail.webp",
+  "slug": "averaging-pitot-tube-flow-measurement"
+}

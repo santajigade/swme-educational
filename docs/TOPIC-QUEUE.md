@@ -7,24 +7,30 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Pressure Transmitter Calibration vs Ranging Explained
-- [ ] Pressure Sensor Types Explained (Strain Gauge, Capacitive, Piezoresistive)
+- [ ] 3 Valve vs 5 Valve Instrument Manifolds Explained
+- [ ] Safety Pattern Pressure Gauges Explained (EN 837 S3)
 
 ## Flow (flow-measurement-guides)
-- [ ] Transit Time vs Doppler Ultrasonic Flow Meters
-- [ ] Pitot Tube and Averaging Pitot Flow Measurement Explained
+- [ ] V Cone Flow Meter Working Principle
+- [ ] Open Channel Flow Measurement with Weirs and Flumes
 
 ## Level (level-measurement-guides)
-- [ ] Radiometric Level Measurement Explained
+- [ ] Laser Level Sensors Explained
+- [ ] Radar Level Installation: Nozzles, Stilling Wells and False Echoes
 
 ## Temperature (temperature-measurement-guides)
 - [ ] NTC vs PTC Thermistors Explained
+- [ ] Thermocouple Tolerance Classes (IEC 60584) Explained
+- [ ] Fiber Optic Temperature Sensors Explained
 
 ## Gas detection (gas-detection-guides)
 - [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
+- [ ] Electrochemical Gas Sensor Working Principle
+- [ ] Gas Detector Alarm Setpoints Explained
 
 ## Valves (industrial-valve-guides)
-- [ ] Double Block and Bleed vs Double Isolation and Bleed Valves
+- [ ] Fire Safe Valves: API 607 vs API 6FA
+- [ ] Ball Valve Seat Materials (PTFE, RPTFE, PEEK, Metal Seated)
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -75,3 +81,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   rtd-2-wire-vs-3-wire-vs-4-wire-connections, hydrogen-gas-detection-in-industrial-plants
 - 2026-12-10: 80-ghz-vs-26-ghz-radar-level-transmitters, valve-flow-coefficient-cv-explained,
   pt100-vs-pt1000-rtd-sensors, photoionization-detectors-for-voc-detection
+- 2026-12-11: pressure-sensor-types-explained, averaging-pitot-tube-flow-measurement,
+  radiometric-level-measurement-explained, double-block-and-bleed-vs-double-isolation-and-bleed
+
+## Removed as duplicates
+- 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
+  how-to-calibrate-a-pressure-transmitter) and "Transit Time vs Doppler Ultrasonic Flow Meters"
+  (covered by clamp-on-ultrasonic-flow-meter-basics, which has its own Doppler section).
