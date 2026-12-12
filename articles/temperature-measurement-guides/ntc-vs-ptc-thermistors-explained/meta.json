@@ -1,0 +1,15 @@
+{
+  "title": "NTC vs PTC Thermistors Explained",
+  "keyword": "ptc thermistor",
+  "subtitle": "How NTC and PTC thermistors behave, the Beta and Steinhart Hart equations with worked examples, self heating limits, and how PTC sensors and relays protect motor windings",
+  "meta_title": "NTC vs PTC Thermistors Explained",
+  "meta_description": "NTC vs PTC thermistors: materials, resistance curves, Beta and Steinhart Hart equations with examples, self heating, and PTC motor protection relay values.",
+  "summary": "How NTC and PTC thermistors differ, how to turn NTC resistance into temperature, how much current self heating allows, and the resistance values behind PTC motor protection.",
+  "card_title": "NTC vs PTC Thermistors",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-12",
+  "status": "published",
+  "sort_order": 18,
+  "thumbnail": "thumbnail.webp",
+  "slug": "ntc-vs-ptc-thermistors-explained"
+}

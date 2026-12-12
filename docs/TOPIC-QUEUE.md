@@ -7,30 +7,38 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] 3 Valve vs 5 Valve Instrument Manifolds Explained
 - [ ] Safety Pattern Pressure Gauges Explained (EN 837 S3)
+- [ ] Manometer Types: U Tube, Inclined and Well Manometers
+- [ ] Bourdon Tube vs Diaphragm vs Capsule Pressure Elements
 
 ## Flow (flow-measurement-guides)
-- [ ] V Cone Flow Meter Working Principle
 - [ ] Open Channel Flow Measurement with Weirs and Flumes
+- [ ] Target Flow Meter Working Principle
+- [ ] Insertion vs Inline Flow Meters
 
 ## Level (level-measurement-guides)
 - [ ] Laser Level Sensors Explained
 - [ ] Radar Level Installation: Nozzles, Stilling Wells and False Echoes
+- [ ] Vibrating Fork Level Switch Working Principle
+- [ ] Bypass Chambers for Level Transmitters and Gauges
 
 ## Temperature (temperature-measurement-guides)
-- [ ] NTC vs PTC Thermistors Explained
 - [ ] Thermocouple Tolerance Classes (IEC 60584) Explained
 - [ ] Fiber Optic Temperature Sensors Explained
+- [ ] Head Mount vs DIN Rail Temperature Transmitters
+- [ ] Spring Loaded RTD and Thermocouple Assemblies in Thermowells
 
 ## Gas detection (gas-detection-guides)
-- [ ] TWA and STEL Exposure Limits Explained for Gas Detectors
 - [ ] Electrochemical Gas Sensor Working Principle
 - [ ] Gas Detector Alarm Setpoints Explained
+- [ ] SIL Rated Fixed Gas Detection Systems Explained
+- [ ] Calibration Gas Cylinders, Regulators and Shelf Life
 
 ## Valves (industrial-valve-guides)
 - [ ] Fire Safe Valves: API 607 vs API 6FA
 - [ ] Ball Valve Seat Materials (PTFE, RPTFE, PEEK, Metal Seated)
+- [ ] Valve Body Materials: WCB, LCC and CF8M Compared
+- [ ] Fugitive Emission Valve Packing and ISO 15848 Classes
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -83,6 +91,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   pt100-vs-pt1000-rtd-sensors, photoionization-detectors-for-voc-detection
 - 2026-12-11: pressure-sensor-types-explained, averaging-pitot-tube-flow-measurement,
   radiometric-level-measurement-explained, double-block-and-bleed-vs-double-isolation-and-bleed
+- 2026-12-12: 3-valve-vs-5-valve-instrument-manifolds, v-cone-flow-meter-working-principle,
+  ntc-vs-ptc-thermistors-explained, twa-and-stel-exposure-limits-for-gas-detectors
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
