@@ -105,7 +105,7 @@ BODY = [
     h2("calc", "Response Time Calculator"),
     p("If you know a sensor's time constant, the calculator below gives its t50, t90 and t99 and the reading it will show a given time after a step, which helps when you set an alarm delay or check whether a probe is fast enough for a loop."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/sensor-response-time/" title="Sensor Response Time Calculator (Time Constant, T63, T90)" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/sensor-response-time/", "Sensor Response Time Calculator (Time Constant, T63, T90)") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/sensor-response-time/", "Sensor Response Time Calculator (Time Constant, T63, T90)") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     h2("select", "Getting a Faster Reading"),
     checklist([
         ("Compare like with like", "Check whether a datasheet quotes t50, t63 or t90, and in water or air."),

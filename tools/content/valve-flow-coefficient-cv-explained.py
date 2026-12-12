@@ -74,7 +74,7 @@ BODY = [
       "Fitting an NPS 4 valve between reducers gives a piping geometry factor Fp of 0.93 on the first pass, so the required Cv rises to 121.7. After rechecking, Emerson arrives at Fp = 0.97, a required Cv of 116.2, and an NPS 4 valve about 75% open."),
     p("The calculator below converts Kv and Cv and works out the coefficient a liquid duty needs, a quick check on the hand calculations above."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/control-valve-kv-cv/" title="Control Valve Kv / Cv Calculator" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/control-valve-kv-cv/", "Control Valve Kv / Cv Calculator") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/control-valve-kv-cv/", "Control Valve Kv / Cv Calculator") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     h2("styles", "Cv per Inch Squared by Valve Style"),
     p("Baumann's table of typical valve flow coefficient values at rated travel gives Cv/d² with d in inches. Multiply by the square of the body size to estimate rated Cv: his own example is a 6 inch eccentric rotary plug valve at 12 × 6² = 432."),
     svg(_chart(), "Typical Cv/d² at rated travel by valve style, from the typical values table in Baumann's Control Valve Primer. Darker bars are globe and plug designs.", 400,

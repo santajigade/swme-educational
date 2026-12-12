@@ -78,8 +78,8 @@ _embed = (
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/hydrostatic-pressure/" '
     'title="Hydrostatic Pressure &amp; Tank Level Calculator" width="100%" height="640" loading="lazy" '
     'style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/hydrostatic-pressure/", "Hydrostatic Pressure &amp; Tank Level Calculator")
-    + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/hydrostatic-pressure/", "Hydrostatic Pressure &amp; Tank Level Calculator")
+    + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'
 )
 
 BODY = [

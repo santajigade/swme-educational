@@ -120,7 +120,7 @@ BODY = [
     p("Water (ρ = 1,000 kg/m³) flowing at 2 m/s in steel pipe stops suddenly. With a = 1,400 m/s, ΔP = 1,000 x 1,400 x 2 = 2,800,000 Pa, or 28 bar. On a 200 m line, 2L/a is about 0.29 s, so a faster closure gives the full rise. Now take a 0 to 10 bar gauge on a line that runs at 6 bar. The spike can take it to about 34 bar, more than twice the 15 bar that 150% of range allows."),
     p("Closing time matters a great deal. The Engineering ToolBox " + ext("https://www.engineeringtoolbox.com/water-hammer-d_966.html", "water hammer formula") + " gives 420 psi (29 bar) for a 100 ft pipe stopping from 6 ft/s with a valve that closes in 0.1 s, and 42 psi (2.9 bar) when it closes in 1 s. The calculator below gives the surge pressure and the critical closure time from the pipe length, wave speed and velocity change."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/water-hammer/" title="Water Hammer Calculator (Joukowsky Equation)" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/water-hammer/", "Water Hammer Calculator (Joukowsky Equation)") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/water-hammer/", "Water Hammer Calculator (Joukowsky Equation)") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     h2("devices", "Overpressure Protection Devices"),
     p("Overpressure protection devices fit between the root valve and the instrument, as in the diagram."),
     INFOGRAPHIC,

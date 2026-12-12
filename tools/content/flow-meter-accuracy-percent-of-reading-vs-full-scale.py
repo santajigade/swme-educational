@@ -76,8 +76,8 @@ _embed = (
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/instrument-accuracy/" '
     'title="Instrument Accuracy Calculator (% of Span vs % of Reading)" width="100%" height="640" loading="lazy" '
     'style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/instrument-accuracy/", "Instrument Accuracy Calculator (% of Span vs % of Reading)")
-    + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/instrument-accuracy/", "Instrument Accuracy Calculator (% of Span vs % of Reading)")
+    + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'
 )
 
 BODY = [

@@ -26,6 +26,11 @@ def ext(url, text):
     return f'<a href="{url}" target="_blank" rel="noopener">{text}</a>'
 
 
+def ext_nf(url, text):
+    """External link with rel=nofollow, for credit links under embedded widgets (Google widget link policy)."""
+    return f'<a href="{url}" target="_blank" rel="nofollow noopener">{text}</a>'
+
+
 def link(url, text):
     return f'<a href="{url}">{text}</a>'
 

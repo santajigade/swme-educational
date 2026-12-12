@@ -83,7 +83,7 @@ BODY = [
     p("The Pt100 column comes from this " + ext("https://www.instrumentationblog.in/how-to-test-an-rtd-pt100/", "Pt100 resistance table") + " for alpha 0.00385; the Pt1000 column is ten times higher, as WIKA states. "
       "To get the value at your own setpoint, for example when testing a switch or transmitter with a resistance simulator, use the calculator below."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/pt100-resistance/" title="Pt100 / Pt1000 Resistance Calculator" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/pt100-resistance/", "Pt100 / Pt1000 Resistance Calculator") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/pt100-resistance/", "Pt100 / Pt1000 Resistance Calculator") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     p("Construction differs too. WIKA says a Pt100 comes in both wire wound and thin film forms, while a Pt1000 is almost always thin film. Price is not a deciding factor: WIKA describes the two as similarly priced."),
     h2("leads", "How Much Does Cable Resistance Matter?"),
     p("Lead resistance adds to the element in a 2 wire circuit, and because a Pt1000 changes ten times as much per degree, the same cable causes a tenth of the error. "

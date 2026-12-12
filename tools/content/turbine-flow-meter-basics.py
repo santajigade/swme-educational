@@ -106,7 +106,7 @@ BODY = [
     p("Flomec defines the K factor as a calibration constant from the meter manufacturer: the number of pulses per unit volume, for example pulses per gallon or per litre. Omega writes it as K = 60f/Q, with f in Hz, Q in gpm and K in pulses per gallon. Flomec's worked example: 500 Hz × 60 s ÷ 100 pulses per gallon = 300 gpm. The " + ext("https://flomecmeters.com/blogs/did-you-know/turbine-flow-meter-frequency-and-k-factor", "frequency and K factor explainer") + " also shows how to work in litres.",
       "The calculator below solves for flow rate, frequency or K factor when you know the other two, so you can check a flow computer or PLC scaling against the meter's calibration sheet."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/flow-meter-k-factor/" title="Flow Meter K-Factor Calculator" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/flow-meter-k-factor/", "Flow Meter K Factor Calculator") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/flow-meter-k-factor/", "Flow Meter K Factor Calculator") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     dyk("DwyerOmega notes that a K factor applies only to the fluid the meter was calibrated on. Change the fluid and the pulses per gallon change too."),
     h2("accuracy", "Accuracy and Turndown"),
     rows([

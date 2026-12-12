@@ -83,7 +83,7 @@ BODY = [
       + ext("https://zentacalculator.com/engineering/dp-flow-square-root/", "DP flow square root calculator") + " converts between percent DP and percent flow when you set the transmitter range."),
     p("Use the calculator below to work out velocity from the measured differential pressure and density, or the differential you should expect at a target velocity."),
     '<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/pitot-tube-velocity/" title="Pitot Tube Velocity Calculator" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'
-    '<p>' + ext("https://zentacalculator.com/engineering/pitot-tube-velocity/", "Pitot Tube Velocity Calculator") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
+    '<p>' + ext_nf("https://zentacalculator.com/engineering/pitot-tube-velocity/", "Pitot Tube Velocity Calculator") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>',
     h2("shapes", "Averaging Pitot Tube Shapes, Accuracy and Pressure Loss"),
     p("Thomas puts advertised probe accuracy at ±3/4% to ±1% of reading, with repeatability around 0.1%, and notes that K can shift by ±2% with Reynolds number unless the transmitter corrects for it. Emerson gives the same ±0.75% to ±1% of flow rate for its "
       + ext("https://www.emerson.com/en-au/automation/measurement-instrumentation/flow-measurement/differential-pressure-dp-flow/about-annubar-pitot-tube-technology", "Annubar averaging pitot tubes")

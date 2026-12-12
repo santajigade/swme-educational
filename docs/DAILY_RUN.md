@@ -83,7 +83,9 @@ they differ):**
      out its auto resize <script>: the swme.ae editor strips scripts and publish.py rejects them.
      Add it to BODY as raw HTML, for example:
      `'<div class="my-4"><iframe src="https://zentacalculator.com/embed/engineering/rotameter-correction/" title="Rotameter Correction Calculator" width="100%" height="640" loading="lazy" style="border:1px solid #e2e5ee;border-radius:12px;max-width:720px;"></iframe>'`
-     `'<p>' + ext("https://zentacalculator.com/engineering/rotameter-correction/", "Rotameter Correction Calculator") + ' by ' + ext("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'`
+     `'<p>' + ext_nf("https://zentacalculator.com/engineering/rotameter-correction/", "Rotameter Correction Calculator") + ' by ' + ext_nf("https://zentacalculator.com/", "Zenta Calculator") + '</p></div>'`
+     The two credit links under the iframe use `ext_nf` (rel="nofollow noopener"), following Google's widget
+     link policy (Santaji, 12 December 2026). Other zentacalculator.com links in the text stay normal `ext` links.
      Copy the calculator's exact title from its page. The sentence before the embed says what the reader
      works out with it. The links count toward the 10 links; the iframe does not. Never use iframe srcdoc.
    * Link each new guide to 1 or 2 related existing guides (URL = /<slug>).
