@@ -5,6 +5,12 @@ On 9 December 2026 Santaji replaced the fixed template with the content quality 
 below. They apply to every article from 10 December 2026. There is no fixed section
 set or section order any more: the components further down are a toolbox, not a checklist.
 
+## Update from Santaji, 12 December 2026
+**Santaji, 12 December 2026 (applies from 13 December 2026, overrides every older length rule):**
+guides are 1,000 to 1,500 words. The extra length comes from more researched depth (another worked
+example, a table, an installation or troubleshooting section), never from padding or repetition.
+The 11 December rules on short paragraphs and sections still apply.
+
 ## Update from Santaji, 11 December 2026
 **Santaji, 11 December 2026 (applies from 12 December 2026, overrides the 9 December wording where
 they differ):**
@@ -31,7 +37,7 @@ they differ):**
    Most guides have none.
 4. **No thin content.** Every guide adds original value: practical steps, our own analysis,
    worked examples, a chart or table from real data. Never just restate a source.
-5. **Length 1,000 to 1,300 words** (replaces 1,000 to 1,625), filled with facts from sources
+5. **Length 1,000 to 1,500 words** (Santaji, 12 December 2026; replaces 1,000 to 1,300), filled with facts from sources
    read in the run. Never pad or repeat.
 6. Every fact, number and quote comes from a source opened in the run. Nothing invented.
 7. **Publish fewer rather than weaker.** If good topics are short on a day, skip.

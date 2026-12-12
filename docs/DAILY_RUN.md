@@ -9,6 +9,11 @@ publish something wrong.
 1,000 to 1,300 words (not 1,625), there is no fixed template, and takeaways, TOC, infographic,
 Did you know and FAQ are optional (FAQ only for real follow up questions).
 
+**Santaji, 12 December 2026 (applies from 13 December 2026, overrides every older length rule):**
+guides are 1,000 to 1,500 words. The extra length comes from more researched depth (another worked
+example, a table, an installation or troubleshooting section), never from padding or repetition.
+The 11 December rules on short paragraphs and sections still apply.
+
 **Santaji, 11 December 2026 (applies from 12 December 2026, overrides the 9 December wording where
 they differ):**
 * Every guide starts with a `takeaways` box (3 to 5 points) and ends with a `faq` (3 to 5 real questions
@@ -56,7 +61,7 @@ they differ):**
      real information: a technically correct SVG diagram or chart, or a table from sourced data.
    * No thin content: every guide adds original value (practical steps, our own analysis, worked
      examples, a chart or table from real data), never just a restated source.
-   * 1,000 to 1,300 words (Santaji, 9 December 2026; replaces 1,000 to 1,625), all from sources
+   * 1,000 to 1,500 words (Santaji, 12 December 2026; replaces 1,000 to 1,300), all from sources
      read in this run, never padding or repetition. 10 or more links (SWME product pages, existing
      guides and blog posts, then instrumentationblog.in, zentacalculator.com, zentaengineering.com
      from docs/LINKS.md), keyword in an H2, plain professional tone, no em or en dashes and no
