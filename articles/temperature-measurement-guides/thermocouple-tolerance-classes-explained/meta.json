@@ -1,0 +1,15 @@
+{
+  "title": "Thermocouple Tolerance Classes (IEC 60584) Explained",
+  "keyword": "thermocouple tolerance",
+  "subtitle": "What Class 1, 2 and 3 mean under IEC 60584 1, the full tolerance table for types K, N, J, T, E, R, S and B, worked examples at real process temperatures, and how the IEC classes line up with ASTM E230 special and standard limits",
+  "meta_title": "Thermocouple Tolerance Classes (IEC 60584)",
+  "meta_description": "IEC 60584 thermocouple tolerance classes 1, 2 and 3 for types K, N, J, T, E, R, S and B, worked examples, a chart and a comparison with ASTM E230 limits.",
+  "summary": "The IEC 60584 Class 1, 2 and 3 tolerances for each thermocouple type, how to work out the limit at your temperature, and how they compare with ASTM E230 special and standard limits.",
+  "card_title": "Thermocouple Tolerance Classes",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-13",
+  "status": "published",
+  "sort_order": 19,
+  "thumbnail": "thumbnail.webp",
+  "slug": "thermocouple-tolerance-classes-explained"
+}

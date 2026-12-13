@@ -17,25 +17,21 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Insertion vs Inline Flow Meters
 
 ## Level (level-measurement-guides)
-- [ ] Laser Level Sensors Explained
 - [ ] Radar Level Installation: Nozzles, Stilling Wells and False Echoes
 - [ ] Vibrating Fork Level Switch Working Principle
 - [ ] Bypass Chambers for Level Transmitters and Gauges
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Thermocouple Tolerance Classes (IEC 60584) Explained
 - [ ] Fiber Optic Temperature Sensors Explained
 - [ ] Head Mount vs DIN Rail Temperature Transmitters
 - [ ] Spring Loaded RTD and Thermocouple Assemblies in Thermowells
 
 ## Gas detection (gas-detection-guides)
-- [ ] Electrochemical Gas Sensor Working Principle
 - [ ] Gas Detector Alarm Setpoints Explained
 - [ ] SIL Rated Fixed Gas Detection Systems Explained
 - [ ] Calibration Gas Cylinders, Regulators and Shelf Life
 
 ## Valves (industrial-valve-guides)
-- [ ] Fire Safe Valves: API 607 vs API 6FA
 - [ ] Ball Valve Seat Materials (PTFE, RPTFE, PEEK, Metal Seated)
 - [ ] Valve Body Materials: WCB, LCC and CF8M Compared
 - [ ] Fugitive Emission Valve Packing and ISO 15848 Classes
@@ -93,6 +89,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   radiometric-level-measurement-explained, double-block-and-bleed-vs-double-isolation-and-bleed
 - 2026-12-12: 3-valve-vs-5-valve-instrument-manifolds, v-cone-flow-meter-working-principle,
   ntc-vs-ptc-thermistors-explained, twa-and-stel-exposure-limits-for-gas-detectors
+- 2026-12-13: laser-level-sensors-explained, fire-safe-valves-api-607-vs-api-6fa,
+  thermocouple-tolerance-classes-explained, electrochemical-gas-sensor-working-principle
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of

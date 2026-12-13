@@ -1,0 +1,15 @@
+{
+  "title": "Electrochemical Gas Sensor Working Principle",
+  "keyword": "electrochemical gas sensor",
+  "subtitle": "How gas reaches the electrodes, what the working, counter and reference electrodes do, how a potentiostat turns nanoamps into a reading, what real H2S sensor datasheets say, and how temperature, humidity and pressure shift the signal",
+  "meta_title": "Electrochemical Gas Sensor Working Principle",
+  "meta_description": "How an electrochemical gas sensor works: capillary, three electrodes, potentiostat circuit, nA/ppm output, H2S datasheet figures, cross sensitivity and drift.",
+  "summary": "How an electrochemical cell turns toxic gas or oxygen into a current, how the potentiostat circuit reads it, and what H2S datasheets say about output, response time, cross sensitivity and life.",
+  "card_title": "Electrochemical Gas Sensors",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-13",
+  "status": "published",
+  "sort_order": 19,
+  "thumbnail": "thumbnail.webp",
+  "slug": "electrochemical-gas-sensor-working-principle"
+}

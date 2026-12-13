@@ -1,0 +1,73 @@
+<div class="p-4 rounded-3 mb-4" style="background:#e8f7f9;border-left:4px solid #0c8599;"><p class="fw-semibold mb-2" style="color:#0c8599;">Key takeaways</p><ul class="mb-0"><li>A laser level sensor times a light pulse to the surface and back, then subtracts that distance from the mounting height to give level.</li><li>The beam is narrow: under 0.2° on the ABB LM200, so the spot is about 14 cm wide at 40 m and can be aimed past ladders, beams and the fill stream.</li><li>Surface colour sets the range. The LM200 reaches 40 m on dark surfaces and 190 m on light ones; fully clear liquids are not measurable.</li><li>Some models handle light to moderate dust with dust tubes and purge air. For heavy dust, steam, condensation or foam, BinMaster points users to 80 GHz radar.</li></ul></div>
+
+<p>A <strong>laser level sensor</strong> measures the distance to a solid or liquid surface with a pulsed infrared beam. The narrow beam finds the surface in tall, narrow silos and in vessels full of internal structure.</p>
+
+<p>It sits in our <a href="/level-transmitters">level transmitter range</a> alongside radar and ultrasonic units, and dust, vapour and vessel shape usually decide between them.</p>
+
+<h2 id="timing">Pulse Timing</h2>
+
+<p>ABB's <a href="https://library.e.abb.com/public/24e3e462cf024b33bb694491cbd2bcb4/DS_LM200-EN%20Rev%20E.pdf" target="_blank" rel="noopener">LM200 laser level transmitter datasheet</a> gives the whole principle in one line: distance equals the speed of light times the time of flight, divided by two. Level is then the reference height minus that distance.</p>
+
+<h3 class="h5 fw-bold mt-4">What the electronics have to resolve</h3>
+
+<p>Light covers about 300,000 km per second. A surface 20 m away returns the pulse after roughly 133 nanoseconds, and a 10 mm change in distance shifts the round trip by only about 67 picoseconds. </p>
+
+<p>The LM200 updates up to 3 times a second, and its menu offers a rolling average buffer of 1 to 25 readings.</p>
+
+<h3 class="h5 fw-bold mt-4">A level example</h3>
+
+<p>Take a silo with the sensor flange 30 m above the cone outlet, set as the reference height. A measured distance of 12.4 m gives a level of 30 minus 12.4, or 17.6 m.</p>
+
+<p>The <a href="https://zentacalculator.com/engineering/vertical-tank-volume/" target="_blank" rel="noopener">vertical tank volume calculator</a> turns that level into a stored volume, and the <a href="https://zentacalculator.com/engineering/4-20ma-scaling/" target="_blank" rel="noopener">4 to 20 mA scaling calculator</a> gives the loop current your control system should see at that level.</p>
+
+<h2 id="beam">Beam Size and Spot</h2>
+
+<p>Divergence is the angle the beam spreads by. ABB gives the spot diameter as 2R × tan(Δ/2), where R is range and Δ the divergence. With the LM200's figure of under 0.2°, the spot is about 3.5 cm at 10 m and 14 cm at 40 m.</p>
+
+<p>ABB's <a href="https://www.abb.com/global/en/areas/automation/measurement-analytics/instrumentation/level/laser-level-transmitters/llt100" target="_blank" rel="noopener">LLT100 laser transmitter page</a> publishes measured spot sizes instead: 0.7 cm at 1 m, 6.6 cm at 10 m, 34 cm at 50 m and 108 cm at 150 m. BinMaster quotes under 1° for its LL 100, which works out at about 87 cm at 50 m.</p>
+
+<figure class="my-5 text-center"><div class="p-3 rounded-3 border" style="background:#fff;"><svg viewBox="0 0 800 370" width="100%" role="img" aria-label="Line chart of laser spot diameter in centimetres against distance up to 50 metres for a 0.2 degree beam, a 1 degree beam and the published LLT100 spot sizes" style="max-width:800px;height:auto;font-family:Inter,Arial,sans-serif;" xmlns="http://www.w3.org/2000/svg"><title>Line chart of laser spot diameter in centimetres against distance up to 50 metres for a 0.2 degree beam, a 1 degree beam and the published LLT100 spot sizes</title><line x1="90" y1="320.0" x2="740" y2="320.0" stroke="#e9ecef"/><text x="82" y="324.0" text-anchor="end" font-size="12" fill="#495057">0</text><line x1="90" y1="264.0" x2="740" y2="264.0" stroke="#e9ecef"/><text x="82" y="268.0" text-anchor="end" font-size="12" fill="#495057">20</text><line x1="90" y1="208.0" x2="740" y2="208.0" stroke="#e9ecef"/><text x="82" y="212.0" text-anchor="end" font-size="12" fill="#495057">40</text><line x1="90" y1="152.0" x2="740" y2="152.0" stroke="#e9ecef"/><text x="82" y="156.0" text-anchor="end" font-size="12" fill="#495057">60</text><line x1="90" y1="96.0" x2="740" y2="96.0" stroke="#e9ecef"/><text x="82" y="100.0" text-anchor="end" font-size="12" fill="#495057">80</text><line x1="90" y1="40.0" x2="740" y2="40.0" stroke="#e9ecef"/><text x="82" y="44.0" text-anchor="end" font-size="12" fill="#495057">100</text><text x="90" y="338" text-anchor="middle" font-size="12" fill="#495057">0</text><text x="220" y="338" text-anchor="middle" font-size="12" fill="#495057">10</text><text x="350" y="338" text-anchor="middle" font-size="12" fill="#495057">20</text><text x="480" y="338" text-anchor="middle" font-size="12" fill="#495057">30</text><text x="610" y="338" text-anchor="middle" font-size="12" fill="#495057">40</text><text x="740" y="338" text-anchor="middle" font-size="12" fill="#495057">50</text><line x1="90" y1="320" x2="740" y2="320" stroke="#495057" stroke-width="2"/><line x1="90" y1="40" x2="90" y2="320" stroke="#495057" stroke-width="2"/><text x="415" y="358" text-anchor="middle" font-size="12" fill="#343a40">Distance from sensor, m</text><text x="24" y="180" text-anchor="middle" font-size="12" fill="#343a40" transform="rotate(-90 24 180)">Spot diameter, cm</text><line x1="90" y1="320.0" x2="740" y2="75.6" stroke="#e8590c" stroke-width="3"/><line x1="90" y1="320.0" x2="740" y2="271.1" stroke="#0c8599" stroke-width="3"/><text x="558" y="124.0" font-size="12" font-weight="700" fill="#e8590c" text-anchor="end">Beam below 1° (BinMaster LL 100)</text><text x="740" y="308.8" font-size="12" font-weight="700" fill="#0c8599" text-anchor="end">Beam below 0.2° (ABB LM200)</text><polyline points="103,318.0 220,301.5 740,224.8" fill="none" stroke="#5f3dc4" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="103" cy="318.0" r="5" fill="#fff" stroke="#5f3dc4" stroke-width="2.5"/><circle cx="220" cy="301.5" r="5" fill="#fff" stroke="#5f3dc4" stroke-width="2.5"/><circle cx="740" cy="224.8" r="5" fill="#fff" stroke="#5f3dc4" stroke-width="2.5"/><text x="732" y="214.8" font-size="12" font-weight="700" fill="#5f3dc4" text-anchor="end">ABB LLT100 published spot sizes</text></svg></div><figcaption class="small text-muted mt-2">Spot diameter against distance. The two solid lines use ABB&#x27;s formula 2R × tan(Δ/2) at the quoted divergence limits; the dashed line joins the spot sizes ABB publishes for the LLT100.</figcaption></figure>
+
+<p>Compare that with a radar or ultrasonic cone, covered in our <a href="/radar-vs-ultrasonic-level-measurement">radar vs ultrasonic level guide</a>. A small spot lets you aim between internal braces or down a narrow silo, but it also means the reading is one point on a solids pile, not an average of the surface.</p>
+
+<h2 id="compare">Laser Level Sensor Models Compared</h2>
+
+<p>The figures below come from ABB's datasheets and product pages and from BinMaster's <a href="https://www.binmaster.com/laser-details" target="_blank" rel="noopener">LL 100 laser sensor page</a>. They show how far the specifications spread between models.</p>
+
+<div class="table-responsive my-4"><table class="table table-bordered table-striped align-middle mb-0" style="--bs-table-striped-bg:#e8f7f9;border-color:#d3f0f4;"><thead><tr><th style="background:#d3f0f4;color:#0a5f6d;"></th><th style="background:#d3f0f4;color:#0a5f6d;">ABB LM200</th><th style="background:#d3f0f4;color:#0a5f6d;">ABB LLT100</th><th style="background:#d3f0f4;color:#0a5f6d;">BinMaster LL 100</th></tr></thead><tbody><tr><td>Range, dark or liquid surface</td><td>0.5 to 40 m (dark)</td><td>0.5 to 30 m (liquids)</td><td>0.3 to 50 m</td></tr><tr><td>Range, light solids</td><td>0.5 to 190 m</td><td>0.5 to 100 m</td><td>0.3 to 50 m</td></tr><tr><td>Accuracy</td><td>±30 mm</td><td>±11 mm typical</td><td>1 inch (25 mm), one standard deviation</td></tr><tr><td>Beam divergence</td><td>Under 0.2°</td><td>Under 0.3° to 0.35° (two figures given)</td><td>Under 1°</td></tr><tr><td>Laser class</td><td>Class 1M measuring beam, 905 nm</td><td>Class 1, 905 nm</td><td>Class 1M</td></tr><tr><td>Process pressure</td><td>Atmospheric (1 bar)</td><td>Up to 49.6 bar with pressure flange</td><td>Not stated</td></tr><tr><td>Operating temperature</td><td>−40 to 60 °C</td><td>−40 to 60 °C</td><td>−20 to 50 °C</td></tr><tr><td>Dust duty</td><td>Light to moderate dust</td><td>Dust and fog penetration</td><td>Low dust only</td></tr></tbody></table></div>
+
+<p>ABB notes that reflectivity, not vessel height, sets the maximum range. Its LM200 range chart drops from 130 m on a white target to 40 m on dark ore and rock.</p>
+
+<h2 id="limits">Dust, Fog and Clear Liquids</h2>
+
+<h3 class="h5 fw-bold mt-4">Dust and fog</h3>
+
+<p>ABB's <a href="https://library.e.abb.com/public/6ef04dde74ea45a9b5ecd528a5ce187c/PG_LASER_ULTRASONIC-EN.pdf" target="_blank" rel="noopener">laser and ultrasonic product guide</a> describes the LM80 and LM200 as designed for dusty and foggy environments, and the LM80 uses last pulse detection for light and moderate dust. BinMaster is blunter about its LL 100: it should not be used in dusty environments.</p>
+
+<p>For heavy dust BinMaster suggests 80 GHz radar or a 3D acoustic scanner, and it prefers radar where there is steam, condensation or foam. Our <a href="/80-ghz-vs-26-ghz-radar-level-transmitters">80 GHz vs 26 GHz radar guide</a> covers that alternative.</p>
+
+<h3 class="h5 fw-bold mt-4">Liquids</h3>
+
+<p>ABB says its lasers measure liquids except completely clear ones. The LM200 manual adds that on liquids the beam must aim perpendicular to the surface, and the LLT100 page quotes a beam direction of 90° ±5° from the flange for liquid duty.</p>
+
+<h3 class="h5 fw-bold mt-4">Pressure and temperature</h3>
+
+<p>The LM80 and LM200 are rated for 1 bar; for pressure vessels ABB mounts them behind a sight glass. The LLT100 offers pressure flanges up to 49.6 bar and a cooling tube that raises the maximum process temperature to 280 °C.</p>
+
+<h2 id="mounting">Mounting and Alignment on a Silo</h2>
+
+<p>The checks below follow ABB and BinMaster's installation notes; our <a href="/level-measurement-in-silos-and-bulk-solids">silo and bulk solids level guide</a> covers the wider choice of technology.</p>
+
+<div class="table-responsive my-4"><table class="table table-bordered table-striped align-middle mb-0" style="--bs-table-striped-bg:#e8f7f9;border-color:#d3f0f4;"><thead><tr><th style="background:#d3f0f4;color:#0a5f6d;">Check</th><th style="background:#d3f0f4;color:#0a5f6d;">What the makers say</th></tr></thead><tbody><tr><td>Beam path</td><td>Mount the unit facing the area to be measured with nothing directly in the beam, and keep it away from the stream of material falling into the silo.</td></tr><tr><td>Aiming</td><td>The LM200 has a red 635 nm Class 3R pointing laser that runs for 2 minutes at power up, so you can check the beam reaches the bottom of the vessel.</td></tr><tr><td>Mount</td><td>ABB's A200 pivot bracket tilts over 180°; BinMaster's adjustable flange allows up to 10° of aiming.</td></tr><tr><td>Dust tube</td><td>ABB's 257 mm stainless dust tube holds a still air space in front of the lens and can be purged.</td></tr><tr><td>Purge air</td><td>For the LM200, ABB specifies oil free dry air at 0.5 to 4 L/min and no more than 5.5 bar.</td></tr><tr><td>Condensation</td><td>Heated optics are optional on the LM80, LM200 and LLT100. On the LM80 the heated lens lowers the upper ambient limit to 45 °C.</td></tr><tr><td>Sun and lens care</td><td>ABB warns not to point the instrument at the sun, and to clean the lens with a damp cloth only.</td></tr><tr><td>Settling</td><td>ABB recommends about 15 minutes of settling after a cold start.</td></tr></tbody></table></div>
+
+<h2 id="safety">Hazardous Areas and Eye Safety</h2>
+
+<p>The LM200 measuring beam and the LL 100 are Class 1M lasers, and BinMaster warns not to view its beam directly with optical instruments. ABB describes the LLT100 measuring laser as eye safe Class 1.</p>
+
+<p>For hazardous areas, the LM200 datasheet lists ATEX II 3G gas approvals and an IECEx dust approval, Ex tb IIIC T85°C Db. ABB offers the LLT100 in an explosion proof Class 1 Division 1 (Zone 1) version and an intrinsically safe version. Check the current certificate for your exact model and zone before ordering.</p>
+
+<p>For other level technologies and worked formulas, the <a href="https://www.instrumentationblog.in/category/process-instrumentation/level-measurement/" target="_blank" rel="noopener">level measurement articles</a> are a good reference, and our <a href="/level-switches">level switches</a> give an independent high level trip where the laser is your only continuous measurement.</p>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<div class="border rounded-3 px-4 py-2 my-4" style="background:#e8f7f9;"><details open class="py-2 border-bottom"><summary class="fw-semibold">Can a laser level sensor measure through a sight glass?</summary><p class="mt-2 mb-1">Yes. ABB states the LM80 and LM200 can be mounted directly to a sight glass for pressure vessel applications, since the sensors themselves are rated for 1 bar.</p></details><details class="py-2 border-bottom"><summary class="fw-semibold">Does a laser need mapping of internal structures like radar does?</summary><p class="mt-2 mb-1">ABB says no mapping or calibration is required for its lasers, because the narrow beam is aimed past obstructions with the pointer instead.</p></details><details class="py-2 border-bottom"><summary class="fw-semibold">Can a laser track a moving stacker or crane?</summary><p class="mt-2 mb-1">Yes. With a reflective target, ABB rates the LM200 for positioning up to 400 m and lists tripper cars, stackers, reclaimers and cranes as applications.</p></details><details class="py-2"><summary class="fw-semibold">What output does a laser level sensor give?</summary><p class="mt-2 mb-1">The units in this guide give 4 to 20 mA with NAMUR fail safe levels. The LM200 adds two relays, and the LLT100 adds HART 7.</p></details></div>
