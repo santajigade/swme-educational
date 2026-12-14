@@ -1,0 +1,15 @@
+{
+  "title": "Open Channel Flow Measurement with Weirs and Flumes",
+  "keyword": "open channel flow measurement",
+  "subtitle": "How a weir or flume turns a level reading into flow, the USBR equations for V notch, rectangular, Cipolletti and Parshall devices, worked examples in SI units, a weir or flume decision table and the checks that keep readings honest",
+  "meta_title": "Open Channel Flow Measurement: Weirs and Flumes",
+  "meta_description": "Open channel flow measurement with weirs and flumes: USBR equations, worked V notch, Francis and Parshall examples, submergence limits and troubleshooting.",
+  "summary": "How weirs and flumes measure flow in open channels, the head to flow equations from the USBR manual with worked examples, when to choose a flume and how to keep the head reading accurate.",
+  "card_title": "Weirs and Flumes for Open Channel Flow",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-14",
+  "status": "published",
+  "sort_order": 19,
+  "thumbnail": "thumbnail.webp",
+  "slug": "weirs-and-flumes-open-channel-flow-measurement"
+}

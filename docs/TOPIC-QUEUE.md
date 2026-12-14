@@ -7,17 +7,14 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Safety Pattern Pressure Gauges Explained (EN 837 S3)
 - [ ] Manometer Types: U Tube, Inclined and Well Manometers
 - [ ] Bourdon Tube vs Diaphragm vs Capsule Pressure Elements
 
 ## Flow (flow-measurement-guides)
-- [ ] Open Channel Flow Measurement with Weirs and Flumes
 - [ ] Target Flow Meter Working Principle
 - [ ] Insertion vs Inline Flow Meters
 
 ## Level (level-measurement-guides)
-- [ ] Radar Level Installation: Nozzles, Stilling Wells and False Echoes
 - [ ] Vibrating Fork Level Switch Working Principle
 - [ ] Bypass Chambers for Level Transmitters and Gauges
 
@@ -32,7 +29,6 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Calibration Gas Cylinders, Regulators and Shelf Life
 
 ## Valves (industrial-valve-guides)
-- [ ] Ball Valve Seat Materials (PTFE, RPTFE, PEEK, Metal Seated)
 - [ ] Valve Body Materials: WCB, LCC and CF8M Compared
 - [ ] Fugitive Emission Valve Packing and ISO 15848 Classes
 
@@ -91,6 +87,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   ntc-vs-ptc-thermistors-explained, twa-and-stel-exposure-limits-for-gas-detectors
 - 2026-12-13: laser-level-sensors-explained, fire-safe-valves-api-607-vs-api-6fa,
   thermocouple-tolerance-classes-explained, electrochemical-gas-sensor-working-principle
+- 2026-12-14: safety-pattern-pressure-gauges-explained, weirs-and-flumes-open-channel-flow-measurement,
+  radar-level-transmitter-installation-guide, ball-valve-seat-materials-explained
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
