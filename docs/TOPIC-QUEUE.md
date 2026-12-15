@@ -7,11 +7,9 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Manometer Types: U Tube, Inclined and Well Manometers
 - [ ] Bourdon Tube vs Diaphragm vs Capsule Pressure Elements
 
 ## Flow (flow-measurement-guides)
-- [ ] Target Flow Meter Working Principle
 - [ ] Insertion vs Inline Flow Meters
 
 ## Level (level-measurement-guides)
@@ -19,12 +17,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Bypass Chambers for Level Transmitters and Gauges
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Fiber Optic Temperature Sensors Explained
 - [ ] Head Mount vs DIN Rail Temperature Transmitters
 - [ ] Spring Loaded RTD and Thermocouple Assemblies in Thermowells
 
 ## Gas detection (gas-detection-guides)
-- [ ] Gas Detector Alarm Setpoints Explained
 - [ ] SIL Rated Fixed Gas Detection Systems Explained
 - [ ] Calibration Gas Cylinders, Regulators and Shelf Life
 
@@ -89,6 +85,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   thermocouple-tolerance-classes-explained, electrochemical-gas-sensor-working-principle
 - 2026-12-14: safety-pattern-pressure-gauges-explained, weirs-and-flumes-open-channel-flow-measurement,
   radar-level-transmitter-installation-guide, ball-valve-seat-materials-explained
+- 2026-12-15: manometer-types-u-tube-inclined-and-well, target-flow-meter-working-principle,
+  fiber-optic-temperature-sensors-explained, gas-detector-alarm-setpoints-explained
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
