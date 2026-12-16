@@ -1,0 +1,15 @@
+{
+  "title": "Vibrating Fork Level Switch Working Principle",
+  "keyword": "vibrating fork level switch",
+  "subtitle": "How a piezo driven fork detects liquid by a drop in resonant frequency, the density, viscosity and particle limits in real datasheets, switching delays, dry on and wet on modes, and how to mount one in a tank or pipe",
+  "meta_title": "Vibrating Fork Level Switch: How It Works",
+  "meta_description": "Vibrating fork level switch working principle: 1400 Hz resonance, density and viscosity limits, switch point, delay, dry on or wet on modes and mounting rules.",
+  "summary": "How a tuning fork point level switch works, the limits that real datasheets give for density, viscosity and solids, how the switch point and delay behave, and the mounting rules for tanks and pipes.",
+  "card_title": "How a Vibrating Fork Switch Works",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-16",
+  "status": "published",
+  "sort_order": 21,
+  "thumbnail": "thumbnail.webp",
+  "slug": "vibrating-fork-level-switch-working-principle"
+}

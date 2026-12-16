@@ -1,0 +1,15 @@
+{
+  "title": "SIL Rated Fixed Gas Detection Systems Explained",
+  "keyword": "SIL rated gas detection",
+  "subtitle": "What a SIL 2 claim on a gas detector means, how PFDavg is added up across detector, logic solver and final element, real safety data from three detectors, a worked loop and what proof testing involves",
+  "meta_title": "SIL Rated Fixed Gas Detection Systems Explained",
+  "meta_description": "SIL rated gas detection explained: EN 50402, PFDavg bands, SFF and HFT, real detector safety data, a worked SIL 2 loop calculation and proof test steps.",
+  "summary": "What SIL means for a fixed gas detection system, how the loop PFDavg is built from detector, logic and final element, safety data from real detectors, a worked example and proof testing.",
+  "card_title": "SIL Rated Gas Detection Explained",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-16",
+  "status": "published",
+  "sort_order": 21,
+  "thumbnail": "thumbnail.webp",
+  "slug": "sil-rated-fixed-gas-detection-systems-explained"
+}

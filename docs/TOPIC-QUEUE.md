@@ -8,25 +8,33 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 
 ## Pressure (pressure-measurement-guides)
 - [ ] Bourdon Tube vs Diaphragm vs Capsule Pressure Elements
+- [ ] Electronic vs Mechanical Pressure Switches
+- [ ] Sanitary Pressure Gauges for Food and Pharma
 
 ## Flow (flow-measurement-guides)
 - [ ] Insertion vs Inline Flow Meters
+- [ ] Steam Flow Measurement Methods
+- [ ] Mass vs Volumetric Flow Measurement
 
 ## Level (level-measurement-guides)
-- [ ] Vibrating Fork Level Switch Working Principle
 - [ ] Bypass Chambers for Level Transmitters and Gauges
+- [ ] Tank Overfill Prevention and API 2350
+- [ ] Hydrostatic Level Measurement in Open Tanks
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Head Mount vs DIN Rail Temperature Transmitters
 - [ ] Spring Loaded RTD and Thermocouple Assemblies in Thermowells
+- [ ] Multipoint Thermocouples for Reactor Temperature Profiling
+- [ ] Thermowell Material Selection
 
 ## Gas detection (gas-detection-guides)
-- [ ] SIL Rated Fixed Gas Detection Systems Explained
 - [ ] Calibration Gas Cylinders, Regulators and Shelf Life
+- [ ] Sample Draw (Aspirated) Gas Detection Systems
+- [ ] Gas Detection Controllers and Control Panels
 
 ## Valves (industrial-valve-guides)
-- [ ] Valve Body Materials: WCB, LCC and CF8M Compared
 - [ ] Fugitive Emission Valve Packing and ISO 15848 Classes
+- [ ] API Valve Trim Numbers Explained
+- [ ] Cryogenic Valves and Extended Bonnets
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -87,6 +95,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   radar-level-transmitter-installation-guide, ball-valve-seat-materials-explained
 - 2026-12-15: manometer-types-u-tube-inclined-and-well, target-flow-meter-working-principle,
   fiber-optic-temperature-sensors-explained, gas-detector-alarm-setpoints-explained
+- 2026-12-16: vibrating-fork-level-switch-working-principle, valve-body-materials-wcb-lcc-cf8m-compared,
+  head-mount-vs-din-rail-temperature-transmitters, sil-rated-fixed-gas-detection-systems-explained
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
