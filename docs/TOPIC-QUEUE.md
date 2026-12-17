@@ -7,17 +7,14 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Bourdon Tube vs Diaphragm vs Capsule Pressure Elements
 - [ ] Electronic vs Mechanical Pressure Switches
 - [ ] Sanitary Pressure Gauges for Food and Pharma
 
 ## Flow (flow-measurement-guides)
-- [ ] Insertion vs Inline Flow Meters
 - [ ] Steam Flow Measurement Methods
 - [ ] Mass vs Volumetric Flow Measurement
 
 ## Level (level-measurement-guides)
-- [ ] Bypass Chambers for Level Transmitters and Gauges
 - [ ] Tank Overfill Prevention and API 2350
 - [ ] Hydrostatic Level Measurement in Open Tanks
 
@@ -32,7 +29,6 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Gas Detection Controllers and Control Panels
 
 ## Valves (industrial-valve-guides)
-- [ ] Fugitive Emission Valve Packing and ISO 15848 Classes
 - [ ] API Valve Trim Numbers Explained
 - [ ] Cryogenic Valves and Extended Bonnets
 
@@ -97,6 +93,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   fiber-optic-temperature-sensors-explained, gas-detector-alarm-setpoints-explained
 - 2026-12-16: vibrating-fork-level-switch-working-principle, valve-body-materials-wcb-lcc-cf8m-compared,
   head-mount-vs-din-rail-temperature-transmitters, sil-rated-fixed-gas-detection-systems-explained
+- 2026-12-17: bourdon-tube-vs-diaphragm-vs-capsule-pressure-elements, insertion-vs-inline-flow-meters,
+  bypass-chambers-for-level-instruments, fugitive-emission-valve-packing-and-iso-15848
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
