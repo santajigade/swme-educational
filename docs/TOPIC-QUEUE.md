@@ -7,11 +7,9 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Electronic vs Mechanical Pressure Switches
 - [ ] Sanitary Pressure Gauges for Food and Pharma
 
 ## Flow (flow-measurement-guides)
-- [ ] Steam Flow Measurement Methods
 - [ ] Mass vs Volumetric Flow Measurement
 
 ## Level (level-measurement-guides)
@@ -19,12 +17,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Hydrostatic Level Measurement in Open Tanks
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Spring Loaded RTD and Thermocouple Assemblies in Thermowells
 - [ ] Multipoint Thermocouples for Reactor Temperature Profiling
 - [ ] Thermowell Material Selection
 
 ## Gas detection (gas-detection-guides)
-- [ ] Calibration Gas Cylinders, Regulators and Shelf Life
 - [ ] Sample Draw (Aspirated) Gas Detection Systems
 - [ ] Gas Detection Controllers and Control Panels
 
@@ -95,6 +91,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   head-mount-vs-din-rail-temperature-transmitters, sil-rated-fixed-gas-detection-systems-explained
 - 2026-12-17: bourdon-tube-vs-diaphragm-vs-capsule-pressure-elements, insertion-vs-inline-flow-meters,
   bypass-chambers-for-level-instruments, fugitive-emission-valve-packing-and-iso-15848
+- 2026-12-18: electronic-vs-mechanical-pressure-switches, steam-flow-measurement-methods,
+  spring-loaded-rtd-and-thermocouple-assemblies, calibration-gas-cylinders-regulators-and-shelf-life
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
