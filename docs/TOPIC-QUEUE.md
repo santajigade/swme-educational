@@ -8,25 +8,33 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 
 ## Pressure (pressure-measurement-guides)
 - [ ] Sanitary Pressure Gauges for Food and Pharma
+- [ ] Pressure Gauge Connection Threads: NPT vs BSP vs Metric
+- [ ] Pressure Gauge Dial Sizes and Mounting Options
 
 ## Flow (flow-measurement-guides)
 - [ ] Mass vs Volumetric Flow Measurement
+- [ ] Flow Computers for Gas Custody Transfer
+- [ ] Multivariable DP Transmitters for Flow Measurement
 
 ## Level (level-measurement-guides)
-- [ ] Tank Overfill Prevention and API 2350
 - [ ] Hydrostatic Level Measurement in Open Tanks
+- [ ] Level Measurement in Foaming and Turbulent Liquids
+- [ ] Automatic Tank Gauging Systems for Storage Terminals
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Multipoint Thermocouples for Reactor Temperature Profiling
 - [ ] Thermowell Material Selection
+- [ ] Tube Skin Thermocouples for Fired Heaters
+- [ ] Thermocouple Troubleshooting: Open Circuits, Reversed Polarity and Drift
 
 ## Gas detection (gas-detection-guides)
-- [ ] Sample Draw (Aspirated) Gas Detection Systems
 - [ ] Gas Detection Controllers and Control Panels
+- [ ] UV vs IR Flame Detectors
+- [ ] Gas Sensor Lifespan and Replacement Intervals
 
 ## Valves (industrial-valve-guides)
-- [ ] API Valve Trim Numbers Explained
 - [ ] Cryogenic Valves and Extended Bonnets
+- [ ] Pressure Seal vs Bolted Bonnet Valves
+- [ ] Valve End Connections: Flanged, Butt Weld, Socket Weld and Threaded
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -93,6 +101,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   bypass-chambers-for-level-instruments, fugitive-emission-valve-packing-and-iso-15848
 - 2026-12-18: electronic-vs-mechanical-pressure-switches, steam-flow-measurement-methods,
   spring-loaded-rtd-and-thermocouple-assemblies, calibration-gas-cylinders-regulators-and-shelf-life
+- 2026-12-19: tank-overfill-prevention-and-api-2350, api-valve-trim-numbers-explained,
+  multipoint-thermocouples-for-reactor-temperature-profiling, sample-draw-gas-detection-systems-explained
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
