@@ -1,0 +1,15 @@
+{
+  "title": "Hydrostatic Level Measurement in Open Tanks",
+  "keyword": "hydrostatic level measurement",
+  "subtitle": "How liquid head becomes a level reading, why the low side is vented, where the transmitter can sit, how to set LRV and URV, and what density changes do to the result",
+  "meta_title": "Hydrostatic Level Measurement in Open Tanks",
+  "meta_description": "Hydrostatic level measurement in open tanks: P = ρgh, venting, mounting below or above the tap, LRV and URV worked examples, density errors and seals.",
+  "summary": "Hydrostatic level in open and vented tanks: the formula, venting, transmitter position, worked LRV and URV calculations, density errors and when to use seals.",
+  "card_title": "Hydrostatic Level in Open Tanks",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-20",
+  "status": "published",
+  "sort_order": 24,
+  "thumbnail": "thumbnail.webp",
+  "slug": "hydrostatic-level-measurement-in-open-tanks"
+}

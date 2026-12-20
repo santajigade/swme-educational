@@ -7,17 +7,14 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Sanitary Pressure Gauges for Food and Pharma
 - [ ] Pressure Gauge Connection Threads: NPT vs BSP vs Metric
 - [ ] Pressure Gauge Dial Sizes and Mounting Options
 
 ## Flow (flow-measurement-guides)
-- [ ] Mass vs Volumetric Flow Measurement
 - [ ] Flow Computers for Gas Custody Transfer
 - [ ] Multivariable DP Transmitters for Flow Measurement
 
 ## Level (level-measurement-guides)
-- [ ] Hydrostatic Level Measurement in Open Tanks
 - [ ] Level Measurement in Foaming and Turbulent Liquids
 - [ ] Automatic Tank Gauging Systems for Storage Terminals
 
@@ -32,7 +29,6 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Gas Sensor Lifespan and Replacement Intervals
 
 ## Valves (industrial-valve-guides)
-- [ ] Cryogenic Valves and Extended Bonnets
 - [ ] Pressure Seal vs Bolted Bonnet Valves
 - [ ] Valve End Connections: Flanged, Butt Weld, Socket Weld and Threaded
 
@@ -103,6 +99,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   spring-loaded-rtd-and-thermocouple-assemblies, calibration-gas-cylinders-regulators-and-shelf-life
 - 2026-12-19: tank-overfill-prevention-and-api-2350, api-valve-trim-numbers-explained,
   multipoint-thermocouples-for-reactor-temperature-profiling, sample-draw-gas-detection-systems-explained
+- 2026-12-20: sanitary-pressure-gauges-for-food-and-pharma, mass-vs-volumetric-flow-measurement,
+  hydrostatic-level-measurement-in-open-tanks, cryogenic-valves-and-extended-bonnets
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of

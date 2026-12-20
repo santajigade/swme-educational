@@ -1,0 +1,15 @@
+{
+  "title": "Mass vs Volumetric Flow Measurement",
+  "keyword": "volumetric flow",
+  "subtitle": "What separates mass flow from volumetric flow, which meters read each, why gas volume shifts with pressure and temperature, and how to convert one into the other with worked numbers",
+  "meta_title": "Mass vs Volumetric Flow Measurement Explained",
+  "meta_description": "Mass vs volumetric flow: which meters measure each, how pressure and temperature change gas volume, actual vs normal m³/h and worked correction examples.",
+  "summary": "Mass flow against volumetric flow: which meters read which, why gas volume moves with pressure and temperature, normal vs actual units and two worked examples.",
+  "card_title": "Mass vs Volumetric Flow",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-20",
+  "status": "published",
+  "sort_order": 23,
+  "thumbnail": "thumbnail.webp",
+  "slug": "mass-vs-volumetric-flow-measurement"
+}
