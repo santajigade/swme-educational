@@ -7,11 +7,9 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 (see "Existing content" in docs/LINKS.md).
 
 ## Pressure (pressure-measurement-guides)
-- [ ] Pressure Gauge Connection Threads: NPT vs BSP vs Metric
 - [ ] Pressure Gauge Dial Sizes and Mounting Options
 
 ## Flow (flow-measurement-guides)
-- [ ] Flow Computers for Gas Custody Transfer
 - [ ] Multivariable DP Transmitters for Flow Measurement
 
 ## Level (level-measurement-guides)
@@ -19,12 +17,10 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 - [ ] Automatic Tank Gauging Systems for Storage Terminals
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Thermowell Material Selection
 - [ ] Tube Skin Thermocouples for Fired Heaters
 - [ ] Thermocouple Troubleshooting: Open Circuits, Reversed Polarity and Drift
 
 ## Gas detection (gas-detection-guides)
-- [ ] Gas Detection Controllers and Control Panels
 - [ ] UV vs IR Flame Detectors
 - [ ] Gas Sensor Lifespan and Replacement Intervals
 
@@ -101,6 +97,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   multipoint-thermocouples-for-reactor-temperature-profiling, sample-draw-gas-detection-systems-explained
 - 2026-12-20: sanitary-pressure-gauges-for-food-and-pharma, mass-vs-volumetric-flow-measurement,
   hydrostatic-level-measurement-in-open-tanks, cryogenic-valves-and-extended-bonnets
+- 2026-12-25: pressure-gauge-connection-threads-npt-vs-bsp-vs-metric, flow-computers-for-gas-custody-transfer,
+  thermowell-material-selection, gas-detection-controllers-and-control-panels
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of

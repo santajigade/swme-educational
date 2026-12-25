@@ -1,0 +1,15 @@
+{
+  "title": "Gas Detection Controllers and Control Panels",
+  "keyword": "gas detection controller",
+  "subtitle": "Analog and addressable inputs, wiring limits, alarm levels, fail safe relays, latching and reset, functional safety standards and what to put on the specification",
+  "meta_title": "Gas Detection Controllers and Control Panels Guide",
+  "meta_description": "How a gas detection controller works: 4 to 20 mA vs addressable Modbus inputs, wiring limits, alarm levels, fail safe relays, latching, SIL and EN 50402.",
+  "summary": "What a gas detection controller does: analog and addressable inputs, wiring limits, alarm levels and zones, fail safe relays, latching and reset, SIL and specification points.",
+  "card_title": "Gas Detection Controllers and Control Panels",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-25",
+  "status": "published",
+  "sort_order": 24,
+  "thumbnail": "thumbnail.webp",
+  "slug": "gas-detection-controllers-and-control-panels"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Flow Computers for Gas Custody Transfer",
+  "keyword": "flow computer",
+  "subtitle": "What a gas flow computer calculates, which AGA and API standards it runs, the records API 21.1 asks for, the no flow cutoff rule with worked numbers, and what to check before a meter station is audited",
+  "meta_title": "Flow Computers for Gas Custody Transfer Explained",
+  "meta_description": "How a flow computer turns DP, pressure and temperature into gas volume at base conditions: AGA 3, AGA 8, API 21.1 records, no flow cutoff and audit checks.",
+  "summary": "What a gas flow computer does at a custody transfer meter station: inputs, AGA and API calculations, API 21.1 QTRs and logs, no flow cutoff examples and audit points.",
+  "card_title": "Flow Computers for Gas Custody Transfer",
+  "author": "SWME Technical Staff",
+  "published": "2026-12-25",
+  "status": "published",
+  "sort_order": 24,
+  "thumbnail": "thumbnail.webp",
+  "slug": "flow-computers-for-gas-custody-transfer"
+}
