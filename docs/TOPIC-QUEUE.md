@@ -8,25 +8,33 @@ Never write a topic that duplicates an existing guide or an SWME blog post
 
 ## Pressure (pressure-measurement-guides)
 - [ ] Pressure Gauge Dial Sizes and Mounting Options
+- [ ] Wireless Pressure Transmitters (WirelessHART)
+- [ ] Pressure Gauge Case Materials and Ingress Protection
 
 ## Flow (flow-measurement-guides)
 - [ ] Multivariable DP Transmitters for Flow Measurement
+- [ ] Sight Flow Indicators Explained
+- [ ] Ultrasonic Gas Flow Meters for Custody Transfer
 
 ## Level (level-measurement-guides)
-- [ ] Level Measurement in Foaming and Turbulent Liquids
 - [ ] Automatic Tank Gauging Systems for Storage Terminals
+- [ ] Tape and Float Level Gauges Explained
+- [ ] Level Measurement in Wastewater Wet Wells
 
 ## Temperature (temperature-measurement-guides)
-- [ ] Tube Skin Thermocouples for Fired Heaters
 - [ ] Thermocouple Troubleshooting: Open Circuits, Reversed Polarity and Drift
+- [ ] Thermowell Insertion Length Selection
+- [ ] Temperature Sensors for Hazardous Areas: Ex d vs Ex i
 
 ## Gas detection (gas-detection-guides)
-- [ ] UV vs IR Flame Detectors
 - [ ] Gas Sensor Lifespan and Replacement Intervals
+- [ ] Refrigerant Leak Detection for A2L Refrigerants
+- [ ] Oxygen Enrichment Monitoring
 
 ## Valves (industrial-valve-guides)
-- [ ] Pressure Seal vs Bolted Bonnet Valves
 - [ ] Valve End Connections: Flanged, Butt Weld, Socket Weld and Threaded
+- [ ] Valve Actuator Sizing and Torque
+- [ ] Globe Valve Plug and Trim Types
 
 ## Published
 - 2026-11-15: what-is-a-pressure-transmitter, gauge-vs-absolute-vs-differential-pressure,
@@ -99,6 +107,8 @@ Never write a topic that duplicates an existing guide or an SWME blog post
   hydrostatic-level-measurement-in-open-tanks, cryogenic-valves-and-extended-bonnets
 - 2026-12-25: pressure-gauge-connection-threads-npt-vs-bsp-vs-metric, flow-computers-for-gas-custody-transfer,
   thermowell-material-selection, gas-detection-controllers-and-control-panels
+- 2026-12-26: level-measurement-in-foaming-and-turbulent-liquids, pressure-seal-vs-bolted-bonnet-valves,
+  tube-skin-thermocouples-for-fired-heaters, uv-vs-ir-flame-detectors
 
 ## Removed as duplicates
 - 2026-12-11: "Pressure Transmitter Calibration vs Ranging" (covered by the trims and reranging section of
